@@ -1,0 +1,50 @@
+"skill","status","data","evidence","warnings"
+"la-independent-group-comparison","ran","UCI Student Performance / Portuguese","n_support=56; n_other=366; gap=-1.3994926; lo=-1.9137896; hi=-0.88519553",""
+"la-paired-comparison","ran","UCI Student Performance / Portuguese","n=634; mean_change=0.68611987; lo=0.57773618; hi=0.79450357",""
+"la-binary-logistic-regression","ran","UCI Student Performance / Portuguese","n=475; grade1_OR=3.1683463; residual_deviance=187.08984",""
+"la-prediction","ran","UCI Student Performance / Portuguese","n_test=163; brier=0.076504995; baseline_brier=0.14727342",""
+"la-xai","ran","UCI Student Performance / Portuguese","G1_permutation_brier_increase=0.089386199; first_case_G1_logit_contribution=-2.8429656",""
+"la-clustering","ran","lamethods/data2 lms.csv","n=285; min_cluster=72; mean_silhouette=0.28389282",""
+"la-lpa","ran","lamethods/data2 lms.csv","n=285; profiles=4; bic=-3254.3718; min_posterior_max=0.50872455",""
+"la-association-rules","ran","UCI Student Performance / Portuguese","n=649; rules=30; max_lift=1.2392965",""
+"la-knowledge-tracing","ran","BKT package simulation_data_500","test_students=125; attempts=1258; rmse=0.37032179; baseline_rmse=0.45230401",""
+"la-sequence-analysis","ran","lamethods/data Chapter 10 engagement sequences","sequences=142; stages=8; paths=103; min_cluster=32; mean_silhouette=0.50192249",""
+"la-sequential-patterns","ran","lamethods/data Chapter 10 engagement sequences","sequences=142; patterns_support_ge_0.2=7; active_to_disengaged_support=0.056338028; max_support=0.78169014",""
+"la-observed-markov","ran","lamethods/data Chapter 12 simulated roles","sequences=200; transitions=3800; published_values_matched=12; leader_to_leader=0.52519894","Time indices (column names) of sequences are not coarceable to numeric.
+Replacing them with integers."
+"la-hidden-markov","ran","lamethods/data Chapter 12 simulated roles","sequences=200; hidden_states=2; initial_loglik=-7013.0911; fitted_loglik=-3685.9851; start_spread=1.1334714e-07","Time indices (column names) of sequences are not coarceable to numeric.
+Replacing them with integers."
+"la-mixture-markov","ran","lamethods/data Chapter 12 simulated roles","sequences=200; clusters=2; initial_loglik=-5907.5233; fitted_loglik=-3648.508; start_spread=1.735566e-07","Time indices (column names) of sequences are not coarceable to numeric.
+Replacing them with integers."
+"la-mixture-hidden-markov","ran","lamethods/data Chapter 12 simulated roles","sequences=200; clusters=2; states_per_cluster=2; initial_loglik=-5214.491; fitted_loglik=-3536.1998; start_spread=3.8600579e-06","Time indices (column names) of sequences are not coarceable to numeric.
+Replacing them with integers."
+"la-multichannel-sequence-distance","ran","lamethods/data Chapter 13 aligned engagement and achievement","sequences=142; channels=2; min_cluster=39; mean_silhouette=0.27886435",""
+"la-multichannel-hidden-markov","ran","lamethods/data Chapter 13 aligned engagement and achievement","sequences=142; channels=2; hidden_states=2; initial_loglik=-3271.4818; fitted_loglik=-1970.4155; start_spread=6.6187567e-08",""
+"la-vasstra","ran","lamethods/data LongitudinalEngagement.csv","students=142; stage_records=1136; latent_states=4; uncertain_states_below_0.7=99; min_trajectory_cluster=24",""
+"la-process-mining","ran","lamethods/data Chapter 1 Moodle Events.xlsx","students=130; student_days=3598; events=95626; distinct_edges=141; edge_occurrences=92028; variants=2646; repeat_actions=51765; timestamp_ties=46; median_elapsed_minutes=109.45833",""
+"la-sna","ran","lamethods/data DLT1 MOOC forum","vertices=445; directed_dyads=1936; density=0.0097985626; largest_in_degree=273",""
+"la-community-detection","ran","lamethods/data DLT1 MOOC forum","vertices=445; communities=14; modularity=0.32217389",""
+"la-temporal-network","ran","lamethods/data DLT1 MOOC forum","events=2443; undated_events=0; weeks=11; first_week_density=0.0022826197; peak_week_dyads=451",""
+"la-ena","ran","rENA RS.data / RescuShell","lines=3824; units=48; undirected_connections=15",""
+"la-ona","ran","ona RS.data / RescuShell","lines=3824; units=48; ordered_connections=36","'tma::decay' is deprecated.
+Use 'tma::context_tensor' instead.
+See help(""Deprecated"") and help(""tma v0.2.0-deprecated""). | 'function (x, args = NULL)
+{
+    .Deprecated(""tma::context_tensor"", ""tma v0.2.0"")
+    (x <= args$window_size) * 1
+}' is deprecated.
+Use 'tma::context_tensor' instead.
+See help(""Deprecated"") and help(""tma v0.2.0-deprecated"")."
+"la-text-analytics","ran","lamethods/data2 feedback df.csv","documents=100; tokens=2310; vocabulary=468; course_document_frequency=71; max_course_tfidf=0.027399225",""
+"la-efa","ran","lavaan HolzingerSwineford1939","n=301; factors=3; min_uniqueness=0.24287665; p_fit.objective=0.033506157",""
+"la-cfa","ran","lavaan HolzingerSwineford1939","n=301; chisq=85.305522; df=24; cfi=0.93055965; rmsea=0.092121485",""
+"la-sem","ran","lavaan HolzingerSwineford1939","n=301; cfi=0.93055965; visual_speed_path=0.29712717; textual_speed_path=0.053290684",""
+"la-psychological-network","ran","lavaan HolzingerSwineford1939","n=301; nonzero_edges=22; max_abs_partial=0.42610672","A dense regularized network was selected (lambda < 0.1 * lambda.max). Recent work indicates a possible drop in specificity. Interpret the presence of the smallest edges with care. Setting threshold = TRUE will enforce higher specificity, at the cost of sensitivity."
+"la-ega","ran","lavaan HolzingerSwineford1939","n=301; variables=9; dimensions=3",""
+"la-irt","ran","mirt LSAT7 / Chalmers 2012 section 4.1","n=1000; items=5; logLik=-2658.8051; reference_logLik=-2657.038","Published loadings match within 0.01; the historical log-likelihood does not match this 2PL implementation."
+"la-cognitive-diagnosis","ran","GDINA frac20 / Ma & de la Torre 2020 section 6","n=536; items=20; item1_unmastered=0.0367; item1_mastered=0.8963",""
+"la-linear-mixed-model","ran","lme4 sleepstudy (Bates et al.)","subjects=18; n=180; days_effect=10.467286; lower=7.4375939; upper=13.496978; random_slope_sd=5.9221377; residual_sd=25.591796",""
+"la-causal-inference","ran","Project STAR public data, AER::STAR","arm_rows=4094; n_complete=3781; schools=78; missing_small=0.072631579; missing_regular=0.073837739; observed_arm_difference=8.8354785; lower=3.2256855; upper=14.445271",""
+"la-educational-recommendation","ran","lamethods/data Events.xlsx, Moodle resource views","users_in_history=128; evaluated_users=99; catalog=31; heldout_clicks_in_catalog=0.51616563; precision_base=0.26868687; precision_model=0.26666667; recall_base=0.30493463; recall_model=0.2997923",""
+"la-graphical-var","ran","lamethods/data2 Motivation.xlsx, 111 weekly measures","weeks=111; lag_rows=110; spectral_radius=0.51592946; lag1_Ce_to_Ce=0.50984218; PCC_Ce_Bs=0.24037127; regularized_Ce_lag1=0.27271631; min_unadjusted_Ljung_Box_p4=0.55407867",""
+"la-usem","ran","lamethods/data2 Motivation.xlsx, 111 weekly measures","weeks=111; lag_rows=110; spectral_radius=0.51592946; contemporaneous_Ce_to_Bs=0.24603257; lag_Ce_to_Bs=-0.073806314; pompom_free_parameters=21",""

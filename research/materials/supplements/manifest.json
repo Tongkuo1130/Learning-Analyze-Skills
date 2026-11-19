@@ -1,0 +1,54 @@
+[
+  {
+    "archive_path": "research/materials/supplements/causal/what-if-2025.txt",
+    "url": "https://miguelhernan.org/whatifbook"
+  },
+  {
+    "archive_path": "research/materials/supplements/sequences/cspade.html",
+    "url": "https://search.r-project.org/CRAN/refmans/arulesSequences/html/cspade.html"
+  },
+  {
+    "archive_path": "research/materials/supplements/mixed-models/paper.html",
+    "url": "https://doi.org/10.18637/jss.v067.i01"
+  },
+  {
+    "archive_path": "research/materials/supplements/irt/mirt.html",
+    "url": "https://philchalmers.github.io/mirt/reference/mirt.html"
+  },
+  {
+    "archive_path": "research/materials/supplements/cognitive-diagnosis/index.html",
+    "url": "https://wenchao-ma.github.io/GDINA/index.html"
+  },
+  {
+    "archive_path": "research/materials/supplements/association/arules-README.md",
+    "url": "https://github.com/mhahsler/arules"
+  },
+  {
+    "archive_path": "research/materials/supplements/recommendation/recommenderlab-README.md",
+    "url": "https://github.com/mhahsler/recommenderlab"
+  },
+  {
+    "archive_path": "research/materials/supplements/tna/package-paper-2025.txt",
+    "url": "https://doi.org/10.1177/01466216251348840"
+  },
+  {
+    "archive_path": "research/materials/supplements/tna/source",
+    "url": "https://github.com/sonsoleslp/tna"
+  },
+  {
+    "archive_path": "research/materials/supplements/mdrqa/wallot-leonardi-2018.txt",
+    "url": "https://doi.org/10.3389/fpsyg.2018.02232"
+  },
+  {
+    "archive_path": "research/materials/supplements/mdrqa/coco-2021.txt",
+    "url": "https://doi.org/10.32614/RJ-2021-062"
+  },
+  {
+    "archive_path": "research/materials/supplements/mdrqa/wallot-2016.txt",
+    "url": "https://doi.org/10.3389/fpsyg.2016.01835"
+  },
+  {
+    "archive_path": "research/materials/supplements/mdrqa/source",
+    "url": "https://github.com/Wallot/MdRQA"
+  }
+]

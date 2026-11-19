@@ -1,0 +1,18 @@
+[
+  {
+    "name": "betweenness",
+    "url": "https://r.igraph.org/reference/betweenness.html"
+  },
+  {
+    "name": "edge_density",
+    "url": "https://r.igraph.org/reference/edge_density.html"
+  },
+  {
+    "name": "cluster_louvain",
+    "url": "https://r.igraph.org/reference/cluster_louvain.html"
+  },
+  {
+    "name": "cluster_leiden",
+    "url": "https://r.igraph.org/reference/cluster_leiden.html"
+  }
+]

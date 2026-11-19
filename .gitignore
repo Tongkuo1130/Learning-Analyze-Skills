@@ -1,0 +1,7 @@
+research/materials/books/
+research/materials/papers/
+research/materials/web/
+research/materials/code/
+research/validation/.data/
+research/validation/.runtime/
+__pycache__/
