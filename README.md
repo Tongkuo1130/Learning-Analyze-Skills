@@ -61,7 +61,7 @@
 - [方法卡目录](methods/README.md)：逐个查看适用问题、数据、追问、步骤、评价与解释边界。
 - [问题与数据路由](methods/问题与数据路由.md)：根据分析目标和数据条件选择候选方法。
 - [共同分析规范](methods/共同分析规范.md)：用户交互、数据预检、参数和报告的共用要求。
-- [按方法索引的原始来源](research/method-source-packs/README.md)：定位教材、论文和作者仓库。
+- [方法阅读笔记](research/method-source-packs/README.md)收录 35 份可直接读取的方法定义、实操要点与原文定位。
 - [来源、分工与覆盖](methods/来源与覆盖说明.md)：阅读深度、版本差异、待补执行分支和审阅记录。
 - [原始资料与示例数据](research/materials/README.md)：提供资料来源与验证数据获取入口。
 - [方法登记表](methods/registry.json)：35 张已审阅方法卡的结构化索引。

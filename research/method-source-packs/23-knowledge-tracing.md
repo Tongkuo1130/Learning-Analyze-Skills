@@ -1,5 +1,13 @@
-# 知识追踪 KT的来源
+# 知识追踪 KT · 阅读笔记
 
-[对应方法卡](../../methods/cards/23-knowledge-tracing.md)
+## 方法与实操要点
 
-- KT — Abdelrahman et al., Knowledge Tracing: A Survey；2022 预印本（[原始来源](https://doi.org/10.1145/3569576)）
+- 标准 BKT 需要按学生和知识点排序的作答。四个参数描述初始掌握、学习转移、猜对和掌握后答错。将知识点映射、重复尝试和提示处理记录到数据字典。
+- 预测当前题时用答题前掌握率。观测答案后按其正确或错误的可能性更新掌握率，再应用学习转移得到下次答题前的状态概率。先用短序列手算核对更新顺序。
+- 用独立学生或时间留出比较下一题正确率，与固定正确率等基线比较。项目已用公开模拟数据运行标准 BKT，真实平台日志上的泛化仍需检查。
+
+## 原文定位
+
+- 2022 预印本 PDF 第 5–9、20–24 页，四参数见第 6 页表 1。[Abdelrahman 等，Knowledge Tracing: A Survey](https://arxiv.org/abs/2201.06953)
+
+[对应方法卡](../../methods/cards/23-knowledge-tracing.md) · [运行验证](../validation/open-data.md)
