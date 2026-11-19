@@ -21,4 +21,4 @@ description: 分析学生、教师或小组之间的回复、提及等社会关�
 
 ## 来源与通用规范
 
-按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/13-sna.md)及[原始材料阅读包](../../research/method-source-packs/13-sna.md)中 B15 §2.3、§3 与归档的 igraph 密度、介数文档。
+按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/13-sna.md)及[方法阅读笔记](../../research/method-source-packs/13-sna.md)中 B15 §2.3、§3 与归档的 igraph 密度、介数文档。

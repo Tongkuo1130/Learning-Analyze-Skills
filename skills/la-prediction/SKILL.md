@@ -16,4 +16,4 @@ description: 用预测时点实际可得的信息预测学习结果，评价新�
 
 预警模型提供风险预测。干预收益须另按分配设计评估，模型依赖可交由[可解释 AI](../la-xai/SKILL.md)分析。
 
-实施时查[方法卡](../../methods/cards/04-prediction.md)和[原始材料阅读包](../../research/method-source-packs/04-prediction.md)。
+实施时查[方法卡](../../methods/cards/04-prediction.md)和[方法阅读笔记](../../research/method-source-packs/04-prediction.md)。

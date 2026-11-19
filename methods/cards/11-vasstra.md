@@ -67,9 +67,9 @@
 
 - R: mclust／相应状态模型、TraMineR、WeightedCluster
 
-- [B11] Learning analytics methods and tutorials - 11  Modeling the Dynamics of Longitudinal Processes in Education. A tutorial with R for The VaSSTra Method：[原始来源](https://lamethods.org/book1/chapters/ch11-vasstra/ch11-vasstra.html)
-- [B09] Learning analytics methods and tutorials - 9  An Introduction and R Tutorial to Model-based Clustering in Education via Latent Profile Analysis：[原始来源](https://lamethods.org/book1/chapters/ch09-model-based-clustering/ch9-model.html)
-- [B10] Learning analytics methods and tutorials - 10  Sequence Analysis in Education: Principles, Technique, and Tutorial with R：[原始来源](https://lamethods.org/book1/chapters/ch10-sequence-analysis/ch10-seq.html)
+- [B11] Learning analytics methods and tutorials - 11  Modeling the Dynamics of Longitudinal Processes in Education. A tutorial with R for The VaSSTra Method
+- [B09] Learning analytics methods and tutorials - 9  An Introduction and R Tutorial to Model-based Clustering in Education via Latent Profile Analysis
+- [B10] Learning analytics methods and tutorials - 10  Sequence Analysis in Education: Principles, Technique, and Tutorial with R
 
 核对定位：B11 §2（三阶段定义）、§3（状态及轨迹算法的不同组合）、§4.3（课程内标准化、合并指标与LPA）、§4.4—4.5（状态序列和轨迹聚类）、§5（适用扩展）。原教程未提供通用误差传播执行器，本卡将其保留为实现前待补条件；也不沿用“所有其他纵向方法只能处理单变量”的泛化表述。
 

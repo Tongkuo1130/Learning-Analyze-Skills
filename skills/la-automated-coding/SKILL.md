@@ -21,6 +21,6 @@ description: 将学习话语单元映射到既有教育代码本。以 BERT 类�
 
 ## 来源与通用规范
 
-按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/19-automated-coding.md)及[原始材料阅读包](../../research/method-source-packs/19-automated-coding.md)中 C10 §3.2–3.9。
+按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/19-automated-coding.md)及[方法阅读笔记](../../research/method-source-packs/19-automated-coding.md)中 C10 §3.2–3.9。
 
 以公开 DeliData 跑通 MiniLM 嵌入、随机森林与按小组留出评估。逐类结果见[运行记录](../../research/validation/open-data.md)。

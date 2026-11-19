@@ -6,12 +6,14 @@
 - 随机试验区分按原始分配与按实际接受干预。观察数据先核对可交换性、正值性、一致性和时间顺序，再决定分层、标准化或加权等路线。
 - 先排查混杂、选择及测量偏差。只有干预组前后两次测量时，可报告变化幅度，效应识别还需要可信对照及设计依据。
 
-## 原文定位
+## 分析示例
 
-- 第 1–3 章目标与识别，第 7–9 章偏差，第 12–15 章估计，§22.4 时间零点。[Hernán & Robins，Causal Inference: What If，2025-01-02 在线修订版](https://miguelhernan.org/whatifbook)
+评估班级实施学习策略训练的效果时，明确哪些班可参与、何时分配、对照接受什么、何时测量成绩。若有未按分配执行的班，分别保留分配和实际完成字段。只有干预组前后测时，报告分数变化并明确缺少可信反事实。
+
+## 书目和章节
+
+- 第 1–3 章目标与识别，第 7–9 章偏差，第 12–15 章估计，§22.4 时间零点。Hernán & Robins，Causal Inference: What If，2025-01-02 在线修订版
 
 ### 延伸阅读
 
-- [Handbook of Learning Analytics 2017；推荐系统第20章、随机实验第18章](https://www.solaresearch.org/publications/hla-17/)
-
-[对应方法卡](../../methods/cards/25-causal.md) · [运行验证](../validation/open-data.md)
+- Handbook of Learning Analytics 2017；推荐系统第20章、随机实验第18章

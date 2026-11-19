@@ -65,8 +65,8 @@
 
 已核对的位置：B04 §3“Grouping and summarizing data”、§9“Joining data”、§10“Missing data”；B05 §2.1—2.4；B06 §6.1—6.7。图形应匹配变量和比较目的，例如直方图检查分布、折线图需要有意义的顺序、散点图查看两变量关联。连接后的基数核对是本项目补充的执行检查。
 
-- [B04] Learning analytics methods and tutorials - 4  An R Approach to Data Cleaning and Wrangling for Education Research：[原始来源](https://lamethods.org/book1/chapters/ch04-data-cleaning/ch4-datacleaning.html)
-- [B05] Learning analytics methods and tutorials - 5  Introductory Statistics with R for Educational Researchers：[原始来源](https://lamethods.org/book1/chapters/ch05-basic-stats/ch5-stats.html)
-- [B06] Learning analytics methods and tutorials - 6  Visualizing and Reporting Educational Data with R：[原始来源](https://lamethods.org/book1/chapters/ch06-data-visualization/ch6-viz.html)
+- [B04] Learning analytics methods and tutorials - 4  An R Approach to Data Cleaning and Wrangling for Education Research
+- [B05] Learning analytics methods and tutorials - 5  Introductory Statistics with R for Educational Researchers
+- [B06] Learning analytics methods and tutorials - 6  Visualizing and Reporting Educational Data with R
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。

@@ -67,9 +67,9 @@ A⇒B不表示时间上A先于B，也不表示A导致B；规则的教育含义�
 
 2026-11-12 核对 Hahsler、Grün 与 Hornik（2005）§1 PDF第2–3页（支持度、置信度、最大与闭合频繁项集）、§2.2–2.3 第7–10页（事务二元表示和结果结构）、§3 第10页（算法与 `appearance` 约束）、§4.2 第15–20页（问卷项化、筛选规则示例）。另查作者指标说明的 Support、Confidence、Coverage、Lift 和 Improvement 小节。页面自报更新日期为2026-09-06。推断设计仍需按事务依赖和搜索过程选择独立验证或适当的检验，示例阈值只用于理解论文案例。
 
-- [arules 2005 论文 PDF](https://doi.org/10.18637/jss.v014.i15) · [原始论文](https://doi.org/10.18637/jss.v014.i15) · [期刊入口](https://doi.org/10.18637/jss.v014.i15)
-- [作者指标说明快照](https://mhahsler.github.io/arules/docs/measures) · [作者原页](https://mhahsler.github.io/arules/docs/measures) · [版本与校验记录](https://doi.org/10.18637/jss.v014.i15)
-- [AR] arules 作者仓库 README：[原始来源](https://github.com/mhahsler/arules)
-- [EDM] Handbook of Educational Data Mining；仅预览及目录，不代表已读对应整章：[原始来源](https://doi.org/10.1201/b10274)
+- Hahsler、Grün 与 Hornik（2005），《arules: A Computational Environment for Mining Association Rules and Frequent Item Sets》（DOI 10.18637/jss.v014.i15）。
+- Michael Hahsler，arules 关联规则指标文档。
+- [AR] arules 作者仓库 README
+- [EDM] Handbook of Educational Data Mining；仅预览及目录，不代表已读对应整章（DOI 10.1201/b10274）
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。

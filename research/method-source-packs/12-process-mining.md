@@ -6,8 +6,10 @@
 - 直接跟随图按案例排序后数相邻活动。每个案例有 n 条有效事件时，通常产生 n−1 条相邻边，断点和过滤规则会改变计数。明示并列时间与重复的处理。
 - 流程发现需要从日志学习流程模型，符合性检查需要明确参照模型。项目跑通的是直接跟随图与描述性性能统计。
 
-## 原文定位
+## 分析示例
 
-- §2 事件日志与流程概念，§4 映射，§5–6 描述性边界。[Learning analytics methods and tutorials - 14  The Why, the How and the When of Educational Process Mining in R](https://lamethods.org/book1/chapters/ch14-process-mining/ch14-process.html)
+同一学生同一任务记录 `查看→提交→反馈→重交` 时，直接跟随图增加三条边。若只有点击时刻，可计算从提交事件到反馈事件的间隔，无法把间隔直接解释成活动持续时间。
 
-[对应方法卡](../../methods/cards/12-process-mining.md) · [运行验证](../validation/open-data.md)
+## 书目和章节
+
+- §2 事件日志与流程概念，§4 映射，§5–6 描述性边界。Learning analytics methods and tutorials - 14  The Why, the How and the When of Educational Process Mining in R

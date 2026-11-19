@@ -15,6 +15,6 @@ description: 使用条目作答估计测验题目参数与连续潜在能力，�
 
 交付题参、能力估计与适当标准误、信息曲线、拟合和量尺说明。能力解释依赖题库与尺度。关注技能组合时选[认知诊断](../la-cognitive-diagnosis/SKILL.md)，关注练习中掌握变化时选知识追踪。首个可对照的复现候选为 Chalmers 2012 §4.1 与附录 A 的 LSAT7。
 
-实施时查[方法卡](../../methods/cards/26-irt.md)和[原始材料阅读包](../../research/method-source-packs/26-irt.md)。
+实施时查[方法卡](../../methods/cards/26-irt.md)和[方法阅读笔记](../../research/method-source-packs/26-irt.md)。
 
 LSAT7 的当前 `mirt` 1.48 验证匹配历史因子载荷，精确对数似然有差异。复现时同时核对软件版本、链接函数和参数化。见[运行记录](../../research/validation/open-data.md)。

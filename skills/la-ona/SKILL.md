@@ -21,4 +21,4 @@ description: 用有序网络分析（ONA）建模话语或活动编码在同一�
 
 ## 来源与通用规范
 
-按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/17-ona.md)及[原始材料阅读包](../../research/method-source-packs/17-ona.md)中 B18 §4.3–4.7、§5.2。
+按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/17-ona.md)及[方法阅读笔记](../../research/method-source-packs/17-ona.md)中 B18 §4.3–4.7、§5.2。

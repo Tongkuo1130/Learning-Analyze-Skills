@@ -68,8 +68,8 @@
 
 - R: arulesSequences、cSPADE
 
-- [SEQ] arulesSequences 官方 cspade 帮助：[原始来源](https://search.r-project.org/CRAN/refmans/arulesSequences/html/cspade.html)
-- [EDM] Handbook of Educational Data Mining；仅预览及目录，不代表已读对应整章：[原始来源](https://doi.org/10.1201/b10274)
+- [SEQ] arulesSequences 官方 cspade 帮助
+- [EDM] Handbook of Educational Data Mining；仅预览及目录，不代表已读对应整章（DOI 10.1201/b10274）
 
 核对定位：SEQ官方帮助的“Arguments”“Details”“Warning”“Examples”（有序事务输入、时间标识、maxwin限制与maxgap示例）。支持度／匹配定义的完整API参考与差异序列检验原始方法仍需补齐；EDM预览只用于确认目录，不作为整章方法细节依据。
 

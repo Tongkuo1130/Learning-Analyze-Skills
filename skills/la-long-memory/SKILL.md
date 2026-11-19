@@ -19,4 +19,4 @@ description: 为等间隔的数值时间序列制定长记忆分析和 Whittle �
 
 教程 Whittle 边界案例的重跑结果见[运行验证](../../research/validation/README.md)。
 
-依据[方法卡](../../methods/cards/35-long-memory.md)和[原始材料阅读包](../../research/method-source-packs/35-long-memory.md)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。
+依据[方法卡](../../methods/cards/35-long-memory.md)和[方法阅读笔记](../../research/method-source-packs/35-long-memory.md)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。

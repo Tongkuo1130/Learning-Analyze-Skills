@@ -15,4 +15,4 @@ description: 估计连续学习结果与解释变量的条件均值关系，检�
 
 交付分析样本、模型式、系数与区间、代表性协变量条件下的预测差异及诊断图。协变量无需逐一正态，推断要审查误差和设计。条件关联仍取决于调整变量的选择；因果效应需另作识别论证。
 
-实施时查[方法卡](../../methods/cards/03-regression.md)和[原始材料阅读包](../../research/method-source-packs/03-regression.md)。
+实施时查[方法卡](../../methods/cards/03-regression.md)和[方法阅读笔记](../../research/method-source-packs/03-regression.md)。

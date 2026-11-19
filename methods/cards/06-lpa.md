@@ -62,7 +62,7 @@ LPA的连续指标模型不同于类别指标的LCA；硬分组后做普通检�
 
 已核对的位置：B09 §2.2高斯混合、§3协方差参数化、§3.1模型选择、§3.2 Mclust、§3.3正则化／重抽样／分类熵、§4.2—4.3实例。来源存在一处口径冲突：§3.1给出BIC=2logL−p log(n)，§3.2和实例按最大值选择，但§3.1综述段另写“lower BIC”。本卡依明确公式和mclust实现采用越大越好，并要求跨软件先核对符号。三步法／远端结果处理尚未由该教程充分覆盖，需专题补充。
 
-- [B09] Learning analytics methods and tutorials - 9  An Introduction and R Tutorial to Model-based Clustering in Education via Latent Profile Analysis：[原始来源](https://lamethods.org/book1/chapters/ch09-model-based-clustering/ch9-model.html)
-- [C19] Advanced learning analytics methods - 19  The Three Levels of Analysis: Variable-centered, Person-centered and Person-specific Analysis in Education：[原始来源](https://lamethods.org/book2/chapters/ch19-three-levels/ch19-three-levels.html)
+- [B09] Learning analytics methods and tutorials - 9  An Introduction and R Tutorial to Model-based Clustering in Education via Latent Profile Analysis
+- [C19] Advanced learning analytics methods - 19  The Three Levels of Analysis: Variable-centered, Person-centered and Person-specific Analysis in Education
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。

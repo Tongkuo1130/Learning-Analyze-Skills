@@ -16,4 +16,4 @@ description: 解释已评估的教育预测模型对变量的整体依赖或单�
 
 重要性是指定数据和指标下的模型依赖，个体贡献解释指定模型输出。变量干预效应需独立的因果设计。
 
-实施时查[方法卡](../../methods/cards/30-xai.md)和[原始材料阅读包](../../research/method-source-packs/30-xai.md)。
+实施时查[方法卡](../../methods/cards/30-xai.md)和[方法阅读笔记](../../research/method-source-packs/30-xai.md)。

@@ -64,7 +64,7 @@
 
 已核对的位置：B05 §3“Statistical hypothesis testing”、§3.1 t-test、§3.2卡方与Fisher、§3.3 ANOVA及Tukey、§3.4—3.5方差和正态诊断。教材呈现的是入门独立样本路线；配对二元、稳健检验、等效检验和聚类推断尚未形成已核对的专门实现，不能仅因本卡提及就自动执行。
 
-- [B05] Learning analytics methods and tutorials - 5  Introductory Statistics with R for Educational Researchers：[原始来源](https://lamethods.org/book1/chapters/ch05-basic-stats/ch5-stats.html)
-- [B06] Learning analytics methods and tutorials - 6  Visualizing and Reporting Educational Data with R：[原始来源](https://lamethods.org/book1/chapters/ch06-data-visualization/ch6-viz.html)
+- [B05] Learning analytics methods and tutorials - 5  Introductory Statistics with R for Educational Researchers
+- [B06] Learning analytics methods and tutorials - 6  Visualizing and Reporting Educational Data with R
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。

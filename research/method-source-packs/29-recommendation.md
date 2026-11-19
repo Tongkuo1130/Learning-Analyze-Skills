@@ -6,9 +6,11 @@
 - 按时间留出训练和评价，冻结每个用户的候选集和截断位置。用热门度等基线比较 Precision@K、Recall@K 或与目标匹配的评价，并报告覆盖率和冷启动。
 - 留出点击代表观测行为，不能单独证明学习增益。项目 Moodle 案例中物品余弦排序略低于热门度基线，候选覆盖率为 51.62%。
 
-## 原文定位
+## 分析示例
 
-- 第 20 章，归档 PDF 第 235–240 页，重点第 236 页的评价阶段。[Handbook of Learning Analytics 2017；推荐系统第20章、随机实验第18章](https://www.solaresearch.org/publications/hla-17/)
-- Recommender Evaluation 的评分和 Top-N 划分方式。[recommenderlab 作者仓库 README](https://github.com/mhahsler/recommenderlab)
+以上一月的资源互动训练，下个月初冻结候选资源池，并排除不可访问的条目。在下一月日志上比较热门度与模型的 Top-K 推荐。报告待评估点击中有多少资源实际属于冻结候选池。
 
-[对应方法卡](../../methods/cards/29-recommendation.md) · [运行验证](../validation/open-data.md)
+## 书目和章节
+
+- 第 20 章，归档 PDF 第 235–240 页，重点第 236 页的评价阶段。Handbook of Learning Analytics 2017；推荐系统第20章、随机实验第18章
+- Recommender Evaluation 的评分和 Top-N 划分方式。recommenderlab 作者仓库 README

@@ -6,12 +6,14 @@
 - 比较固定效应结构时通常按相同分析样本以 ML 重拟合。最终参数估计可按模型目标选择 REML。分别检查残差、收敛和随机效应奇异边界。
 - 项目用 Sleepstudy 核对连续结果随机截距与斜率案例。小样本推断、时间相关残差、非线性增长或二元结果需另选适合的模型。
 
-## 原文定位
+## 分析示例
 
-- §1.1、§2.1–2.2 模型结构，§3.4 REML，§4 与 §5.2 优化诊断和比较。[Bates et al. 2015，lme4 方法论文官方页面](https://doi.org/10.18637/jss.v067.i01)
+把每人每周成绩整理成长表，用随机截距描述不同学生的基线差异，再检查是否有足够信息估计每人自己的时间斜率。若 0 表示首次测量，固定截距才可按首次测量的平均水平解释。
+
+## 书目和章节
+
+- §1.1、§2.1–2.2 模型结构，§3.4 REML，§4 与 §5.2 优化诊断和比较。Bates et al. 2015，lme4 方法论文官方页面（DOI 10.18637/jss.v067.i01）
 
 ### 延伸阅读
 
-- [Learning analytics methods and tutorials - 11  Modeling the Dynamics of Longitudinal Processes in Education. A tutorial with R for The VaSSTra Method](https://lamethods.org/book1/chapters/ch11-vasstra/ch11-vasstra.html)
-
-[对应方法卡](../../methods/cards/24-longitudinal-multilevel.md) · [运行验证](../validation/open-data.md)
+- Learning analytics methods and tutorials - 11  Modeling the Dynamics of Longitudinal Processes in Education. A tutorial with R for The VaSSTra Method

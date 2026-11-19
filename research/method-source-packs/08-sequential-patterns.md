@@ -4,14 +4,18 @@
 
 - 把每个学习者或会话放在独立序列里。定义模式是否允许跳过中间事件、最大间隔、总跨度和同时事件的处理，匹配不能跨越指定会话边界。
 - 支持度是含至少一次匹配的有效序列数除以有效序列总数。例如两条序列共出现 `A→B` 五次，若两条各有匹配，支持度为 100%，匹配次数为五次。
-- `cSPADE` 的间隔参数应按版本文档和时间编码核对。频繁模式可用于发现线索，正式组间差异还需单独的推断设计。
+- 准备 `cSPADE` 事务时，给 `sequenceID` 和 `eventID` 分配正整数，并按两列依次排序。同一事件的多项活动合在同一个项集里。
+- `maxgap` 是相邻匹配事件允许的最大间隔，单位取决于事件时间编码。归档版本禁用 `maxwin`。需要限制整个模式的时间跨度时，在原始序列上按该限制重查匹配并重新计算支持度。
+- 频繁模式可用于发现线索，正式组间差异还需单独的推断设计。
 
-## 原文定位
+## 分析示例
 
-- Arguments、Details、Warning 和 Examples。[arulesSequences 官方 cspade 帮助](https://search.r-project.org/CRAN/refmans/arulesSequences/html/cspade.html)
+分别在两个会话里搜索 `观看→练习`。一条记录是 `观看→问答→练习`，另一条是 `观看→练习`。若只算相邻匹配，支持度为 1/2。若允许跳过一项，支持度为 2/2。输出时同时保留命中的会话数和允许的间隔。
+
+## 书目和章节
+
+- Arguments、Details、Warning 和 Examples。arulesSequences 官方 cspade 帮助
 
 ### 延伸阅读
 
-- [Handbook of Educational Data Mining；仅预览及目录，不代表已读对应整章](https://doi.org/10.1201/b10274)
-
-[对应方法卡](../../methods/cards/08-sequential-patterns.md) · [运行验证](../validation/open-data.md)
+- Handbook of Educational Data Mining；仅预览及目录，不代表已读对应整章（DOI 10.1201/b10274）

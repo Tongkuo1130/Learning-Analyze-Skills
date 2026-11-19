@@ -20,4 +20,4 @@ description: 在学习事件或状态的有序序列上构建条件概率转移�
 
 使用归档示例核对转移概率与初始分布时，见[运行验证与重跑程序](../../research/validation/README.md)。
 
-依据[方法卡](../../methods/cards/31-tna.md)和[原始材料阅读包](../../research/method-source-packs/31-tna.md)。核对实现时读归档的 [转移权重源码](https://github.com/sonsoleslp/tna/blob/a7638bfa90ddf85e752199a3a01f1598d8f62311/R/build.R)与 [bootstrap 源码](https://github.com/sonsoleslp/tna/blob/a7638bfa90ddf85e752199a3a01f1598d8f62311/R/bootstrap.R)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。
+依据[方法卡](../../methods/cards/31-tna.md)和[方法阅读笔记](../../research/method-source-packs/31-tna.md)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。

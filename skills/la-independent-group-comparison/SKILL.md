@@ -15,4 +15,4 @@ description: 估计教育研究中互不配对且可视为独立单位的两个�
 
 交付组别概况、预定对比、原量尺效应和区间，以及检验、假设与多重性口径。用效应大小和精度解释教育意义。要主张等效需预先给出实质等效界限及相应设计，干预因果问题须补分配与识别依据。
 
-实施时查[方法卡](../../methods/cards/02-group-comparison.md)和[原始材料阅读包](../../research/method-source-packs/02-group-comparison.md)。
+实施时查[方法卡](../../methods/cards/02-group-comparison.md)和[方法阅读笔记](../../research/method-source-packs/02-group-comparison.md)。

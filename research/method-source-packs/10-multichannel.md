@@ -6,8 +6,10 @@
 - 多通道距离可结合各通道的替换代价和权重。对量纲、状态数及权重做敏感性检查，避免一个通道因编码粒度过细主导结果。
 - 多通道 HMM 用共同隐状态解释多个观测通道，核对给定状态后通道之间仍有多大依赖。比较初值与拟合，记录每通道发射分布。
 
-## 原文定位
+## 分析示例
 
-- §13.2.1–13.2.3 数据结构、代价及模型，§13.2.4 协变量，§13.5 比较。[Learning analytics methods and tutorials - 13  Multi-channel sequence analysis in educational research: An introduction and tutorial with R](https://lamethods.org/book1/chapters/ch13-multichannel/ch13-multi.html)
+把同一学生每周的讨论活跃度和作业完成状态对齐。若一周作业数据漏记，保留由测量缺失造成的空值。做联合距离时记录两通道权重，拟合共同隐状态时分别检查各通道的发射分布。
 
-[对应方法卡](../../methods/cards/10-multichannel.md) · [运行验证](../validation/open-data.md)
+## 书目和章节
+
+- §13.2.1–13.2.3 数据结构、代价及模型，§13.2.4 协变量，§13.5 比较。Learning analytics methods and tutorials - 13  Multi-channel sequence analysis in educational research: An introduction and tutorial with R

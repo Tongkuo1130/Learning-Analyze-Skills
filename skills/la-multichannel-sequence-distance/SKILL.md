@@ -13,4 +13,4 @@ description: 比较同一学习者或小组的同步离散通道所组成的完�
 
 交付通道字典、对齐与缺失规则、代价和权重、联合及分通道轨迹图、候选配置和稳定性。距离聚类支持路径类型描述。需要潜在状态转移和发射时用[多通道隐 Markov](../la-multichannel-hidden-markov/SKILL.md)，只有一个通道时用[整体序列分析](../la-sequence-analysis/SKILL.md)。
 
-按需查[方法卡](../../methods/cards/10-multichannel.md)及[原始阅读包](../../research/method-source-packs/10-multichannel.md) B13 §13.2.1–13.2.3、§13.4.4。
+按需查[方法卡](../../methods/cards/10-multichannel.md)及[方法阅读笔记](../../research/method-source-packs/10-multichannel.md) B13 §13.2.1–13.2.3、§13.4.4。

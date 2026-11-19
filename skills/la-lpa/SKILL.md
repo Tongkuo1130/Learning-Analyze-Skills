@@ -16,4 +16,4 @@ description: 用高斯混合模型探索连续教育指标的潜在剖面，比�
 
 模型拟合与群体性质的解释受所设分布、尺度、候选模型范围和样本约束。
 
-实施时查[方法卡](../../methods/cards/06-lpa.md)和[原始材料阅读包](../../research/method-source-packs/06-lpa.md)。
+实施时查[方法卡](../../methods/cards/06-lpa.md)和[方法阅读笔记](../../research/method-source-packs/06-lpa.md)。

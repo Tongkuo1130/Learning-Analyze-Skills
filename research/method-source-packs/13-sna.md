@@ -6,10 +6,12 @@
 - 有向简单图且排除自环时，密度是边数除以 n(n−1)。度数计边条数，强度累计权重。介数若使用权重作为路径长度，应明确怎样把互动强度转成距离。
 - 报告节点、边和可能的互动范围。比较班级时统一边的定义、观察窗口与名册纳入。公开论坛案例同时核对了 445 个节点和 1,936 条有向边。
 
-## 原文定位
+## 分析示例
 
-- §2.3 构边，§3.1、§3.3–3.4 密度、简化和中心性。[Learning analytics methods and tutorials - 15  Social Network Analysis: A primer, a guide and a tutorial in R](https://lamethods.org/book1/chapters/ch15-sna/ch15-sna.html)
-- [igraph 权重与介数](https://r.igraph.org/reference/betweenness.html)
-- [igraph 密度](https://r.igraph.org/reference/edge_density.html)
+如果三名同学可能互相回复，且有 `A→B`、`B→A`、`B→C` 三条去重有向边，排除自环时密度为 3/6。另列各边回复次数作为权重。报告名册中的未发言者是否被纳入。
 
-[对应方法卡](../../methods/cards/13-sna.md) · [运行验证](../validation/open-data.md)
+## 书目和章节
+
+- §2.3 构边，§3.1、§3.3–3.4 密度、简化和中心性。Learning analytics methods and tutorials - 15  Social Network Analysis: A primer, a guide and a tutorial in R
+- igraph 权重与介数
+- igraph 密度

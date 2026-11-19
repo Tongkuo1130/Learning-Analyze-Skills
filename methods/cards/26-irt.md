@@ -64,8 +64,8 @@
 
 - R 候选包为 mirt。首个复现候选是论文 §4.1 的 LSAT7 单维二元模型，结合附录 A 核对计分和信息图。
 
-- [IRT] mirt 作者官方函数文档；Chalmers 2012 方法论文 DOI 10.18637/jss.v048.i06：[原始来源](https://philchalmers.github.io/mirt/reference/mirt.html)
-- Chalmers（2012），《mirt: A Multidimensional Item Response Theory Package for the R Environment》。[论文 PDF](https://doi.org/10.18637/jss.v048.i06) · [原始论文](https://doi.org/10.18637/jss.v048.i06) · [JSS 正式论文](https://doi.org/10.18637/jss.v048.i06)
+- [IRT] mirt 作者函数文档。
+- Chalmers（2012），《mirt: A Multidimensional Item Response Theory Package for the R Environment》（DOI 10.18637/jss.v048.i06）。
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。
 

@@ -14,4 +14,4 @@ description: 根据直接观测的状态序列估计稳定潜在类型及类型�
 
 类型反映在所选模型下的转移规律差异。若类型内仍有随时间演变的潜在状态，用[混合隐 Markov](../la-mixture-hidden-markov/SKILL.md)。若目标是描述路径形状，考虑[整体序列分析](../la-sequence-analysis/SKILL.md)。
 
-按需查[方法卡](../../methods/cards/09-markov.md)及[原始阅读包](../../research/method-source-packs/09-markov.md) B12 §2.2、§4.2.3、§4.3。
+按需查[方法卡](../../methods/cards/09-markov.md)及[方法阅读笔记](../../research/method-source-packs/09-markov.md) B12 §2.2、§4.2.3、§4.3。

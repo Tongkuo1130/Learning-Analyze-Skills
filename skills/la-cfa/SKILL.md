@@ -21,4 +21,4 @@ description: 用验证性因子分析（CFA）检验预先指定的教育量表�
 
 ## 来源与通用规范
 
-按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/20-factor-analysis.md)及[原始材料阅读包](../../research/method-source-packs/20-factor-analysis.md)中 B20 §5.1–5.4，跨组比较另参照[结构方程模型方法卡](../../methods/cards/21-sem.md)。
+按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/20-factor-analysis.md)及[方法阅读笔记](../../research/method-source-packs/20-factor-analysis.md)中 B20 §5.1–5.4，跨组比较另参照[结构方程模型方法卡](../../methods/cards/21-sem.md)。

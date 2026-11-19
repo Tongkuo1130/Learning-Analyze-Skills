@@ -13,4 +13,4 @@ description: 用已观测的离散状态估计一步转移规律与初始分布�
 
 交付初始分布、行分母、转移矩阵、模型假设及适用时的预测评价和不确定性。转移概率的尺度取决于所定义的观测步长，因果解释需独立设计。共同规律遮盖稳定亚群时看[混合 Markov](../la-mixture-markov/SKILL.md)，观测是潜在状态指标时看[隐 Markov](../la-hidden-markov/SKILL.md)。强调网络结构可回[方法路由](../la-method-router/SKILL.md)。
 
-按需查[方法卡](../../methods/cards/09-markov.md)及[原始阅读包](../../research/method-source-packs/09-markov.md) B12 §2.1、§4.2.1。
+按需查[方法卡](../../methods/cards/09-markov.md)及[方法阅读笔记](../../research/method-source-packs/09-markov.md) B12 §2.1、§4.2.1。

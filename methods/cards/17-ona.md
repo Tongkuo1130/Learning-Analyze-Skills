@@ -62,7 +62,7 @@
 
 - 教程R: `ona`为建模包，`tma`提供上下文累积相关能力；具体接口与版本须核对，不能仅安装tma就视为ONA实现齐备。
 
-- [B18] Learning analytics methods and tutorials - 18  Epistemic Network Analysis and Ordered Network Analysis in Learning Analytics：[原始来源](https://lamethods.org/book1/chapters/ch18-ena-ona/ch18-ena.html)
+- [B18] Learning analytics methods and tutorials - 18  Epistemic Network Analysis and Ordered Network Analysis in Learning Analytics
 
 核对定位：B18 §4.1（`ona`与`tma`）、§4.3.3–4.3.7（`hoo_rules`、window、response→ground及模型）、§4.4.1–4.4.4（K²连接、归一化与坐标）、§4.6–4.7（比较及评价）、§5.2（投影）。教程 `return.ena.set=FALSE`用于保留ONA而非无向表示，窗口7与示例超大窗口均是案例设置。尚未用人工构造序列验证当前包的实际箭头、对角连接与计数口径。
 

@@ -15,4 +15,4 @@ description: 用教育数据描述成绩、参与和活动分布，梳理缺失�
 
 交付字段字典、分母明确的数据概况、异常及处理记录和图表。检查极端值是否来自口径、连接或采集错误，保留可信的极端个体。活动代理指标的解释依赖构念与采集证据。推断组差、变量关联或未来表现时分别转入相应分析。实现可从 R 基础统计和 dplyr、ggplot2 开始。
 
-实施时查[方法卡](../../methods/cards/01-eda.md)和[原始材料阅读包](../../research/method-source-packs/01-eda.md)。
+实施时查[方法卡](../../methods/cards/01-eda.md)和[方法阅读笔记](../../research/method-source-packs/01-eda.md)。

@@ -6,12 +6,14 @@
 - 独立连续结果可从 Welch 比较起步，另报组均值、差值和区间。分类结果用列联表，比较前明确分母与低频格子的处理。
 - 班级分配或同班重复观测会改变独立单位。支持班与普通班的观测差异只能按给定设计解释。配对二元、聚类推断和等效检验要单独核方法。
 
-## 原文定位
+## 分析示例
 
-- §3.1–3.5，t 检验、列联表、ANOVA 及假设检查。[Learning analytics methods and tutorials - 5  Introductory Statistics with R for Educational Researchers](https://lamethods.org/book1/chapters/ch05-basic-stats/ch5-stats.html)
+前后测先按学生 ID 配对，再算每人的后测减前测。若三人的差值为 2、−1、5 分，平均变化为 2 分。报告完整配对人数和差值区间。若对应的是两个独立班级的一次测量，则按设计处理班级层次，再比较分数。
+
+## 书目和章节
+
+- §3.1–3.5，t 检验、列联表、ANOVA 及假设检查。Learning analytics methods and tutorials - 5  Introductory Statistics with R for Educational Researchers
 
 ### 延伸阅读
 
-- [Learning analytics methods and tutorials - 6  Visualizing and Reporting Educational Data with R](https://lamethods.org/book1/chapters/ch06-data-visualization/ch6-viz.html)
-
-[对应方法卡](../../methods/cards/02-group-comparison.md) · [运行验证](../validation/open-data.md)
+- Learning analytics methods and tutorials - 6  Visualizing and Reporting Educational Data with R

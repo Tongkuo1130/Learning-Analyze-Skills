@@ -83,9 +83,8 @@
 
 - R: lme4为候选；残差相关和复杂连续时间模型需专门实现
 
-- [LME] Bates et al. 2015，lme4 方法论文官方页面：[原始来源](https://doi.org/10.18637/jss.v067.i01)
-- [LME-PDF] 同篇正式论文：[48页PDF](https://doi.org/10.18637/jss.v067.i01) · [按PDF页序提取的全文](https://doi.org/10.18637/jss.v067.i01) · [来源、日期与校验值](https://doi.org/10.18637/jss.v067.i01)
-- [B11] Learning analytics methods and tutorials - 11  Modeling the Dynamics of Longitudinal Processes in Education. A tutorial with R for The VaSSTra Method：[原始来源](https://lamethods.org/book1/chapters/ch11-vasstra/ch11-vasstra.html)
+- [LME] Bates 等（2015），《Fitting Linear Mixed-Effects Models Using lme4》（DOI 10.18637/jss.v067.i01）。
+- [B11] Learning analytics methods and tutorials - 11  Modeling the Dynamics of Longitudinal Processes in Education. A tutorial with R for The VaSSTra Method
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。
 

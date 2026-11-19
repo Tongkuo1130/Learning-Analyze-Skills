@@ -14,4 +14,4 @@ description: 用单一观测序列推断随时间变化的潜在离散状态，�
 
 交付初始、转移和发射矩阵、候选模型对照和带不确定性的状态轨迹。隐状态标签是模型解释，心理构念效度需独立证据。多个同步通道用[多通道隐 Markov](../la-multichannel-hidden-markov/SKILL.md)，另有固定潜在类型用[混合隐 Markov](../la-mixture-hidden-markov/SKILL.md)。
 
-按需查[方法卡](../../methods/cards/09-markov.md)及[原始阅读包](../../research/method-source-packs/09-markov.md) B12 §2.3、§2.6、§4.2.2。
+按需查[方法卡](../../methods/cards/09-markov.md)及[方法阅读笔记](../../research/method-source-packs/09-markov.md) B12 §2.3、§2.6、§4.2.2。

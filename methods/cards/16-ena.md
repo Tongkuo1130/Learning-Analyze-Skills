@@ -65,8 +65,8 @@
 
 - R: rENA；窗口与旋转函数以版本文档为准
 
-- [B18] Learning analytics methods and tutorials - 18  Epistemic Network Analysis and Ordered Network Analysis in Learning Analytics：[原始来源](https://lamethods.org/book1/chapters/ch18-ena-ona/ch18-ena.html)
-- [H17] Handbook of Learning Analytics 2017，第15章 Epistemic Network Analysis: A Worked Example of Theory-Based Learning Analytics：[全文入口](https://www.solaresearch.org/publications/hla-17/) · [官方目录](https://www.solaresearch.org/publications/hla-17/)。本轮详细核对依据为B18；H17保留为补充阅读入口。
+- [B18] Learning analytics methods and tutorials - 18  Epistemic Network Analysis and Ordered Network Analysis in Learning Analytics
+- [H17] Handbook of Learning Analytics 2017，第15章 Epistemic Network Analysis: A Worked Example of Theory-Based Learning Analytics：全文入口 · 官方目录。本轮详细核对依据为B18；H17保留为补充阅读入口。
 
 核对定位：B18 §3.3.1–3.3.5（unit、conversation、moving stanza和分组旋转）、§3.4.1–3.4.4（连接向量、球面归一化、坐标及旋转）、§3.6（坐标比较示例）、§3.7.1–3.7.3（解释方差、co-registration及返回原文）、§5.1（投影）。窗口7、二维展示与示例t/U检验均不作为所有项目的默认设置。确认性推断和嵌套样本的具体检验实现尚待专项选择。
 

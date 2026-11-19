@@ -21,4 +21,4 @@ description: 用探索图分析（EGA）从条目条件关联网络估计测量�
 
 ## 来源与通用规范
 
-按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/22-psychological-network.md)及[原始材料阅读包](../../research/method-source-packs/22-psychological-network.md)中 C13 §3.1–3.3。
+按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/22-psychological-network.md)及[方法阅读笔记](../../research/method-source-packs/22-psychological-network.md)中 C13 §3.1–3.3。

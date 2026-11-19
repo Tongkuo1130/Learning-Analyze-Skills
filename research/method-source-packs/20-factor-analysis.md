@@ -6,8 +6,10 @@
 - CFA 在拟合前指定条目属于哪个因子、是否允许交叉载荷与残差相关。报告载荷、整体拟合、局部残差和异常解。若用同一样本探索和改模型，明确之后需要独立验证。
 - 连续或有序条目的估计器及识别约束可能不同。跨组比较还需匹配比较目标的不变性检查。项目三因子案例复现了 χ² 约 85.31、df=24。
 
-## 原文定位
+## 分析示例
 
-- §4.1–4.3 EFA，§5.1–5.4 CFA 与独立验证。[Learning analytics methods and tutorials - 20  Factor Analysis in Education Research Using R](https://lamethods.org/book1/chapters/ch20-factor-analysis/ch20-factor.html)
+若量表有十二题，理论上属于三个维度，先保存题目、选项值和反向规则。用 CFA 检验预先设定的三维结构。若研究目的是探索可能的维度，可用 EFA 提出候选，并保留独立样本供后续确认。
 
-[对应方法卡](../../methods/cards/20-factor-analysis.md) · [运行验证](../validation/open-data.md)
+## 书目和章节
+
+- §4.1–4.3 EFA，§5.1–5.4 CFA 与独立验证。Learning analytics methods and tutorials - 20  Factor Analysis in Education Research Using R

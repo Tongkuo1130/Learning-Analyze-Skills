@@ -64,8 +64,8 @@
 
 - R: tidytext、tm、topicmodels；中文处理另选并验证
 
-- [C09] Advanced learning analytics methods - 9  The Use of Natural Language Processing in Learning Analytics：[原始来源](https://lamethods.org/book2/chapters/ch09-nlp/ch09-nlp.html)
-- [C10] Advanced learning analytics methods - 10  Using BERT-like Language Models for Automated Discourse Coding: A Primer and Tutorial：[原始来源](https://lamethods.org/book2/chapters/ch10-bert/ch10-bert.html)
+- [C09] Advanced learning analytics methods - 9  The Use of Natural Language Processing in Learning Analytics
+- [C10] Advanced learning analytics methods - 10  Using BERT-like Language Models for Automated Discourse Coding: A Primer and Tutorial
 
 核对定位：C09 §3.1（分词与清洗）、§3.2（TF-IDF）、§3.3（DTM、LDA与主题数）、§3.4（提取式摘要）、§3.5.1–3.5.2（句级与词级情感）。该章以英文课程评价为例，不能直接验证中文或情感构念的测量效度。LDA的alpha控制文档主题比例先验，影响同时取决于主题数及参数化；不沿用教程中“higher alpha更specific”的简化表述作为调参规则。文本预处理、主题解释与构念效度仍需当前语料的人工检查。
 

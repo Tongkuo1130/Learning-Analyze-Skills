@@ -21,4 +21,4 @@ description: 分析带时间的社会关系，比较关系网络的阶段变化�
 
 ## 来源与通用规范
 
-按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/15-temporal-network.md)及[原始材料阅读包](../../research/method-source-packs/15-temporal-network.md)中 B17 §2、§4，尤其是教程区间构造代码与文字口径的差别。
+按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/15-temporal-network.md)及[方法阅读笔记](../../research/method-source-packs/15-temporal-network.md)中 B17 §2、§4，尤其是教程区间构造代码与文字口径的差别。

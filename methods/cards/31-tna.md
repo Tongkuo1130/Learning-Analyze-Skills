@@ -62,11 +62,11 @@
 
 - R: tna；本次仓库DESCRIPTION为1.3.1，提交见来源索引
 
-- [C15] Advanced learning analytics methods - 15  Mapping Relational Dynamics with Transition Network Analysis: A Primer and Tutorial：[原始来源](https://lamethods.org/book2/chapters/ch15-tna/ch15-tna.html)
-- [C16] Advanced learning analytics methods - 16  Capturing The Breadth and Dynamics of the Temporal Processes with Frequency Transition Network Analysis: A Primer and Tutorial：[原始来源](https://lamethods.org/book2/chapters/ch16-ftna/ch16-ftna.html)
-- [C17] Advanced learning analytics methods - 17  Mining Patterns and Clusters with Transition Network Analysis: A Heterogeneity Approach：[原始来源](https://lamethods.org/book2/chapters/ch17-tna-clusters/ch17-tna-clusters.html)
-- [TNA] Tikka et al. 2025，tna 软件包方法论文：[原始来源](https://doi.org/10.1177/01466216251348840)
-- [TNA-REPO] tna 原作者仓库快照；具体提交见 COMMIT.txt：[原始来源](https://github.com/sonsoleslp/tna)
+- [C15] Advanced learning analytics methods - 15  Mapping Relational Dynamics with Transition Network Analysis: A Primer and Tutorial
+- [C16] Advanced learning analytics methods - 16  Capturing The Breadth and Dynamics of the Temporal Processes with Frequency Transition Network Analysis: A Primer and Tutorial
+- [C17] Advanced learning analytics methods - 17  Mining Patterns and Clusters with Transition Network Analysis: A Heterogeneity Approach
+- [TNA] Tikka et al. 2025，tna 软件包方法论文（DOI 10.1177/01466216251348840）
+- [TNA-REPO] tna 原作者仓库快照；具体提交见 COMMIT.txt
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。
 

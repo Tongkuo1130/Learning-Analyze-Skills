@@ -65,8 +65,8 @@ SHAP等分解预测，不证明变量的因果效应或改变变量会带来同�
 
 已核对的位置：C06 §3.1（model_performance、model_parts及自定义损失）、§3.2分类解释；C07 §2、§4.2—4.4（Break Down、SHAP、LIME）；C11 §4.4—4.6及§5（把XAI结果交给LLM表述与输出不稳定）。C06中“permutation significance”不应自动译作统计显著，C07对SHAP的简化描述也不意味着其在相关特征下拥有唯一的因果解释。
 
-- [C06] Advanced learning analytics methods - 6  Explainable Artificial Intelligence in Education: A Tutorial for Identifying the Variables that Matter：[原始来源](https://lamethods.org/book2/chapters/ch06-xai-global/ch06-xai-global.html)
-- [C07] Advanced learning analytics methods - 7  Individualized Explainable Artificial Intelligence: A Tutorial For Identifying Local and individual Predictions：[原始来源](https://lamethods.org/book2/chapters/ch07-xai-local/ch07-xai-local.html)
-- [C11] Advanced learning analytics methods - 11  LLMs for Explainable Artificial Intelligence: Automating Natural Language Explanations of Predictive Analytics Models：[原始来源](https://lamethods.org/book2/chapters/ch11-llmsxai/ch11-llmsxai.html)
+- [C06] Advanced learning analytics methods - 6  Explainable Artificial Intelligence in Education: A Tutorial for Identifying the Variables that Matter
+- [C07] Advanced learning analytics methods - 7  Individualized Explainable Artificial Intelligence: A Tutorial For Identifying Local and individual Predictions
+- [C11] Advanced learning analytics methods - 11  LLMs for Explainable Artificial Intelligence: Automating Natural Language Explanations of Predictive Analytics Models
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。

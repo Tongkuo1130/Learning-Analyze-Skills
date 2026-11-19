@@ -59,7 +59,7 @@
 
 - 教程R实现为后续核对对象，尚未封装
 
-- [C21] Advanced learning analytics methods - 21  Detecting Long-Memory Psychological Processes in Academic Settings Using Whittle’s Maximum Likelihood Estimator: An Application with R：[原始来源](https://lamethods.org/book2/chapters/ch21-mle/ch21-mle.html)
+- [C21] Advanced learning analytics methods - 21  Detecting Long-Memory Psychological Processes in Academic Settings Using Whittle’s Maximum Likelihood Estimator: An Application with R
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。
 

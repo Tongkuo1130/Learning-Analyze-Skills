@@ -64,6 +64,6 @@
 
 已核对的位置：B08 §3.1 k-means及§3.1.2.3 k-medoids、§3.2层次聚类、§3.3簇数与ASW、§4.2.4跨方法比较。该章允许评价距离与聚类距离不同；本卡要求透明记录其差别，而不把某种距离或轮廓阈值设为普遍规范。混合量尺的具体编码／距离仍需按数据另核。
 
-- [B08] Learning analytics methods and tutorials - 8  Dissimilarity-based Cluster Analysis of Educational Data: A Comparative Tutorial using R：[原始来源](https://lamethods.org/book1/chapters/ch08-clustering/ch8-clus.html)
+- [B08] Learning analytics methods and tutorials - 8  Dissimilarity-based Cluster Analysis of Educational Data: A Comparative Tutorial using R
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。

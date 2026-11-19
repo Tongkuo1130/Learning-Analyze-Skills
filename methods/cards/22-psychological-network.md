@@ -60,8 +60,8 @@
 
 - R: qgraph、bootnet、mgm；EGA: EGAnet
 
-- [B19] Learning analytics methods and tutorials - 19  Psychological Networks: A Modern Approach to Analysis of Learning and Complex Learning Processes：[原始来源](https://lamethods.org/book1/chapters/ch19-psychological-networks/ch19-psych.html)
-- [C13] Advanced learning analytics methods - 13  The Advanced Applications of Psychological Networks with Exploratory Graph Analysis：[原始来源](https://lamethods.org/book2/chapters/ch13-ega/ch13-ega.html)
+- [B19] Learning analytics methods and tutorials - 19  Psychological Networks: A Modern Approach to Analysis of Learning and Complex Learning Processes
+- [C13] Advanced learning analytics methods - 13  The Advanced Applications of Psychological Networks with Exploratory Graph Analysis
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。
 

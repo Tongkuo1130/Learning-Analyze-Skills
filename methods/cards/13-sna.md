@@ -64,10 +64,10 @@
 
 - R: igraph；推断方法按比较设计另选
 
-- 2026-11-07补充本地快照：[betweenness](https://r.igraph.org/reference/betweenness.html)、[edge_density](https://r.igraph.org/reference/edge_density.html)。原始HTML及下载校验值位于同一目录。
+- 2026-11-07补充本地快照：betweenness、edge_density。原始HTML及下载校验值位于同一目录。
 
-- [B15] Learning analytics methods and tutorials - 15  Social Network Analysis: A primer, a guide and a tutorial in R：[原始来源](https://lamethods.org/book1/chapters/ch15-sna/ch15-sna.html)
+- [B15] Learning analytics methods and tutorials - 15  Social Network Analysis: A primer, a guide and a tutorial in R
 
-核对定位：B15 §2.3（回复、共现、多重图及聚合）、§3.1（密度与自环）、§3.3（合并重复边）、§3.4（degree／strength及中心性）。实现边界另核 [igraph betweenness 的 `weights` 参数](https://r.igraph.org/reference/betweenness.html)和 [edge_density 的 Details／loops 参数](https://r.igraph.org/reference/edge_density.html)，查阅日期 2026-11-06。后续仍需按选定指标补齐检验或重抽样方案；本卡没有复现教程数值。
+核对定位：B15 §2.3（回复、共现、多重图及聚合）、§3.1（密度与自环）、§3.3（合并重复边）、§3.4（degree／strength及中心性）。实现边界另核 igraph betweenness 的 `weights` 参数和 edge_density 的 Details／loops 参数，查阅日期 2026-11-06。后续仍需按选定指标补齐检验或重抽样方案；本卡没有复现教程数值。
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。

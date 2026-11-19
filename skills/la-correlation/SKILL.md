@@ -15,4 +15,4 @@ description: 量化两个学习指标在同一分析单位上的线性或单调�
 
 交付散点图、系数、区间和有效样本，注明方向、量尺与不确定性。Pearson 接近零只说明估计的线性关联弱。相关系数的解释以样本、测量质量和关联形式为限。
 
-实施时查[方法卡](../../methods/cards/03-regression.md)和[原始材料阅读包](../../research/method-source-packs/03-regression.md)。
+实施时查[方法卡](../../methods/cards/03-regression.md)和[方法阅读笔记](../../research/method-source-packs/03-regression.md)。

@@ -69,7 +69,7 @@
 
 - R: TraMineR、seqHMM、WeightedCluster
 
-- [B13] Learning analytics methods and tutorials - 13  Multi-channel sequence analysis in educational research: An introduction and tutorial with R：[原始来源](https://lamethods.org/book1/chapters/ch13-multichannel/ch13-multi.html)
+- [B13] Learning analytics methods and tutorials - 13  Multi-channel sequence analysis in educational research: An introduction and tutorial with R
 
 核对定位：B13 §13.2.1—13.2.2（同步、字母表、缺失与可视化）、§13.2.3.1（联合字母表和多通道代价）、§13.2.3.2（混合HMM）、§13.2.4（协变量）、§13.5（模型比较及案例限制）。协变量可能参与类型形成，而非仅给固定类型事后加解释；教程软件对协变量的能力需与实际选定版本核对。
 

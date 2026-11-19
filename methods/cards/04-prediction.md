@@ -66,10 +66,10 @@
 
 已核对的位置：B07 §3.4—3.7（按周累计特征、随机森林分类、训练内10折调参及测试评价）；C04 §3.2—3.4、§3.6（分层80/20示例和分类评价）；C22 §4.1（个人模型）。10折、80/20及预测至第5周均为教程设置，不是套件默认。分组／时间验证、校准及训练内完整预处理是本项目补充的评价设计，需要后续在实现中验证。
 
-- [B07] Learning analytics methods and tutorials - 7  Predictive Modelling in Learning Analytics: A Machine Learning Approach in R：[原始来源](https://lamethods.org/book1/chapters/ch07-prediction/ch7-pred.html)
-- [C03] Advanced learning analytics methods - 3  Artificial Intelligence: Using Machine Learning to Predict Students’ Performance：[原始来源](https://lamethods.org/book2/chapters/ch03-prediction/ch03-prediction.html)
-- [C04] Advanced learning analytics methods - 4  Artificial Intelligence: Using Machine Learning to Classify Students and Predict Low Achievers：[原始来源](https://lamethods.org/book2/chapters/ch04-classification/ch04-classification.html)
-- [C05] Advanced learning analytics methods - 5  Comparative Analysis of Regularization Methods for Predicting Student Certification：[原始来源](https://lamethods.org/book2/chapters/ch05-regularization/ch05-regularization.html)
-- [C22] Advanced learning analytics methods - 22  Automating Individualized Machine Learning and AI Prediction using AutoML: The Case of Idiographic Predictions：[原始来源](https://lamethods.org/book2/chapters/ch22-automl/ch22-automl.html)
+- [B07] Learning analytics methods and tutorials - 7  Predictive Modelling in Learning Analytics: A Machine Learning Approach in R
+- [C03] Advanced learning analytics methods - 3  Artificial Intelligence: Using Machine Learning to Predict Students’ Performance
+- [C04] Advanced learning analytics methods - 4  Artificial Intelligence: Using Machine Learning to Classify Students and Predict Low Achievers
+- [C05] Advanced learning analytics methods - 5  Comparative Analysis of Regularization Methods for Predicting Student Certification
+- [C22] Advanced learning analytics methods - 22  Automating Individualized Machine Learning and AI Prediction using AutoML: The Case of Idiographic Predictions
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。

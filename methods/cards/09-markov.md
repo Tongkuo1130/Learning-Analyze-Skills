@@ -75,8 +75,8 @@
 
 - R: seqHMM、TraMineR；具体结构需核函数
 
-- [B12] Learning analytics methods and tutorials - 12  A Modern Approach to Transition Analysis and Process Mining with Markov Models in Education：[原始来源](https://lamethods.org/book1/chapters/ch12-markov/ch12-markov.html)
-- [B13] Learning analytics methods and tutorials - 13  Multi-channel sequence analysis in educational research: An introduction and tutorial with R：[原始来源](https://lamethods.org/book1/chapters/ch13-multichannel/ch13-multi.html)
+- [B12] Learning analytics methods and tutorials - 12  A Modern Approach to Transition Analysis and Process Mining with Markov Models in Education
+- [B13] Learning analytics methods and tutorials - 13  Multi-channel sequence analysis in educational research: An introduction and tutorial with R
 
 核对定位：B12 §2.1—2.4（MM／MMM／HMM／MHMM）、§2.5（多通道）、§2.6（EM、数值极大似然和路径）、§4.1.1—4.1.3（结构、起点与结果）、§4.3（随机过程挖掘）。B13 §13.2.4说明教程版seqHMM以时间不变协变量预测类型归属；模型理论允许的扩展不能直接当成所选软件现成功能，当前API仍待复核。
 

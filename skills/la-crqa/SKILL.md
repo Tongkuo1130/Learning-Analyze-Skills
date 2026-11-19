@@ -20,4 +20,4 @@ description: 用交叉递归量化分析 CRQA 比较两条可比较的有序序�
 
 偏移方向、矩阵分母及手算样例见[运行验证](../../research/validation/README.md)。
 
-依据[方法卡](../../methods/cards/32-rqa.md)和[原始材料阅读包](../../research/method-source-packs/32-rqa.md)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。
+依据[方法卡](../../methods/cards/32-rqa.md)和[方法阅读笔记](../../research/method-source-packs/32-rqa.md)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。

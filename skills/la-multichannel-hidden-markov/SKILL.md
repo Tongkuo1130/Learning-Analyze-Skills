@@ -14,4 +14,4 @@ description: 用同一对象同步观测的多个离散通道推断共同潜在�
 
 需要识别固定类型且每类有自己的潜在动态时转入[混合隐 Markov](../la-mixture-hidden-markov/SKILL.md)。单个通道转入[单通道隐 Markov](../la-hidden-markov/SKILL.md)。
 
-按需查[方法卡](../../methods/cards/10-multichannel.md)、[多通道阅读包](../../research/method-source-packs/10-multichannel.md) B13 §13.2.3.2、§13.4.5 以及 [Markov 阅读包](../../research/method-source-packs/09-markov.md) B12 §2.5、§4.2.2。
+按需查[方法卡](../../methods/cards/10-multichannel.md)、[多通道阅读笔记](../../research/method-source-packs/10-multichannel.md) B13 §13.2.3.2、§13.4.5 以及 [Markov 阅读笔记](../../research/method-source-packs/09-markov.md) B12 §2.5、§4.2.2。

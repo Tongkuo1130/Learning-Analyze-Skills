@@ -61,9 +61,9 @@
 
 - 教程R: graphicalVAR、mlGraphicalVAR、pompom；多层及连续时间扩展需分别核对
 
-- [C18] Advanced learning analytics methods - 18  Individualized Analytics: Within-Person and Idiographic Analysis：[原始来源](https://lamethods.org/book2/chapters/ch18-idio/ch18-idio.html)
-- [C19] Advanced learning analytics methods - 19  The Three Levels of Analysis: Variable-centered, Person-centered and Person-specific Analysis in Education：[原始来源](https://lamethods.org/book2/chapters/ch19-three-levels/ch19-three-levels.html)
-- [C20] Advanced learning analytics methods - 20  Idiographic Networks: A tutorial on Graphical Vector Autoregression and Unified Structural Equation Modeling：[原始来源](https://lamethods.org/book2/chapters/ch20-var/ch20-var.html)
+- [C18] Advanced learning analytics methods - 18  Individualized Analytics: Within-Person and Idiographic Analysis
+- [C19] Advanced learning analytics methods - 19  The Three Levels of Analysis: Variable-centered, Person-centered and Person-specific Analysis in Education
+- [C20] Advanced learning analytics methods - 20  Idiographic Networks: A tutorial on Graphical Vector Autoregression and Unified Structural Equation Modeling
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。
 

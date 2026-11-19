@@ -14,4 +14,4 @@ description: 比较完整学习路径的组成、顺序、位置或持续时间�
 
 交付状态字典、样本流、序列图、距离与代价配置，及适用时的簇规模、代表轨迹和稳定性。相似路径体现所选表示下的模式，生成机制和教学成效需另外验证。局部片段转入[频繁序列模式](../la-sequential-patterns/SKILL.md)，实际流程和等待转入[过程挖掘](../la-process-mining/SKILL.md)。
 
-按需查[方法卡](../../methods/cards/07-sequence.md)及[原始阅读包](../../research/method-source-packs/07-sequence.md) B10 §3.1、§4.3、§4.6。
+按需查[方法卡](../../methods/cards/07-sequence.md)及[方法阅读笔记](../../research/method-source-packs/07-sequence.md) B10 §3.1、§4.3、§4.6。

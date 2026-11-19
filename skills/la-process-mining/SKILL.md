@@ -14,4 +14,4 @@ description: 从按个案排序的学习事件日志描述实际流程、路径�
 
 交付事件日志契约、变体表、流程图、各项分母及有数据支持的性能摘要。DFG 表示直接跟随关系，并发或约束的推断需要相应模型。高频路线的教学成效需另行评估。比较路径形状用[整体序列分析](../la-sequence-analysis/SKILL.md)，转移概率及其模型假设用[观测 Markov](../la-observed-markov/SKILL.md)。
 
-按需查[方法卡](../../methods/cards/12-process-mining.md)及[原始阅读包](../../research/method-source-packs/12-process-mining.md) B14 §2、§4–6。教程提供流程图和描述性性能示例，流程发现与符合性需要补专题操作依据。
+按需查[方法卡](../../methods/cards/12-process-mining.md)及[方法阅读笔记](../../research/method-source-packs/12-process-mining.md) B14 §2、§4–6。教程提供流程图和描述性性能示例，流程发现与符合性需要补专题操作依据。

@@ -6,8 +6,10 @@
 - 每对代码在上下文中共同出现时累计为无向连接。常用连接向量含 K(K−1)/2 个不重复代码对。对单位向量做适当归一化，再使用共同投影或预定旋转比较分布。
 - 报告窗口、编码可靠性、投影解释方差与回溯原文的证据。组间差异检验按实际独立单位处理，避免把同一人的每一行当独立样本。
 
-## 原文定位
+## 分析示例
 
-- §3.3–3.4 窗口、归一化和投影，§3.6–3.7 比较与诊断，§5.1 投影。[Learning analytics methods and tutorials - 18  Epistemic Network Analysis and Ordered Network Analysis in Learning Analytics](https://lamethods.org/book1/chapters/ch18-ena-ona/ch18-ena.html)
+用 A 表示提出主张、B 表示提供证据。若两类编码在同一会话且落入规定窗口，累计一个无向 A–B 连接。统计比较可按学生累计连接，再回到产生该连接的话语核对其含义。
 
-[对应方法卡](../../methods/cards/16-ena.md) · [运行验证](../validation/open-data.md)
+## 书目和章节
+
+- §3.3–3.4 窗口、归一化和投影，§3.6–3.7 比较与诊断，§5.1 投影。Learning analytics methods and tutorials - 18  Epistemic Network Analysis and Ordered Network Analysis in Learning Analytics

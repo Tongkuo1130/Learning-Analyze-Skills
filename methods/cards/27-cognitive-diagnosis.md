@@ -64,8 +64,8 @@
 
 - R 候选包为 GDINA。论文 §5 的二元概率题数据可作为首个复现候选。拟合、题目级比较、Q 矩阵建议和个体分类应单独核对输出。
 
-- [CDM] GDINA 作者官方页面；Ma & de la Torre 2020 方法论文 DOI 10.18637/jss.v093.i14：[原始来源](https://wenchao-ma.github.io/GDINA/index.html)
-- Ma 与 de la Torre（2020），《GDINA: An R Package for Cognitive Diagnosis Modeling》。[论文 PDF](https://doi.org/10.18637/jss.v093.i14) · [原始论文](https://doi.org/10.18637/jss.v093.i14) · [JSS 正式论文](https://doi.org/10.18637/jss.v093.i14)
+- [CDM] GDINA 作者函数文档。
+- Ma 与 de la Torre（2020），《GDINA: An R Package for Cognitive Diagnosis Modeling》（DOI 10.18637/jss.v093.i14）。
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。
 

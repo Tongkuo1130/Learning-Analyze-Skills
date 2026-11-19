@@ -74,7 +74,7 @@
 
 - R: bupaverse、bupaR、processmapR等；教程外算法另核
 
-- [B14] Learning analytics methods and tutorials - 14  The Why, the How and the When of Educational Process Mining in R：[原始来源](https://lamethods.org/book1/chapters/ch14-process-mining/ch14-process.html)
+- [B14] Learning analytics methods and tutorials - 14  The Why, the How and the When of Educational Process Mining in R
 
 核对定位：B14 §2（事件日志、活动实例、DFG、发现与符合性）、§4.1（bupaverse工具范围）、§5（过滤与描述性推断限制）、§6（明确教程未执行流程发现／符合性检查）。后两项需要另补专门来源、算法及验证案例；本卡不把本教程的限制泛化为整个流程挖掘领域没有评价方法。
 

@@ -6,9 +6,11 @@
 - 检验局部独立、收敛、异常题参和整体现象。能力和题参依赖模型标定。报告计分方法与信息在哪些能力水平较充分。
 - LSAT7 的五项载荷与 Chalmers 原论文接近。新版 `mirt` 的对数似然与旧例不一致。复现历史结果需核对参数化、版本及积分设置。
 
-## 原文定位
+## 分析示例
 
-- mirt 函数的 Arguments 与 Details，包括题型与估计器。[mirt 作者官方函数文档；Chalmers 2012 方法论文 DOI 10.18637/jss.v048.i06](https://philchalmers.github.io/mirt/reference/mirt.html)
-- [Chalmers（2012）§2–3、§4.1 和附录 A，原理、LSAT7 与计分](https://doi.org/10.18637/jss.v048.i06)
+在作答矩阵中保留缺答与答错的区分。拟合 2PL 后，同时呈现题目区分度和难度，并展示测验信息在哪段能力范围较高。若题目含共同材料，检查这种设计是否造成局部依赖。
 
-[对应方法卡](../../methods/cards/26-irt.md) · [运行验证](../validation/open-data.md)
+## 书目和章节
+
+- mirt 函数的 Arguments 与 Details，包括题型与估计器。mirt 作者官方函数文档；Chalmers 2012 方法论文 DOI 10.18637/jss.v048.i06
+- Chalmers（2012）§2–3、§4.1 和附录 A，原理、LSAT7 与计分（DOI 10.18637/jss.v048.i06）

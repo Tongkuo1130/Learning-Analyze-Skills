@@ -64,8 +64,8 @@
 
 - 教程R: text等；生成式方案另核模型与评估流程
 
-- [C10] Advanced learning analytics methods - 10  Using BERT-like Language Models for Automated Discourse Coding: A Primer and Tutorial：[原始来源](https://lamethods.org/book2/chapters/ch10-bert/ch10-bert.html)
-- [C09] Advanced learning analytics methods - 9  The Use of Natural Language Processing in Learning Analytics：[原始来源](https://lamethods.org/book2/chapters/ch09-nlp/ch09-nlp.html)
+- [C10] Advanced learning analytics methods - 10  Using BERT-like Language Models for Automated Discourse Coding: A Primer and Tutorial
+- [C09] Advanced learning analytics methods - 9  The Use of Natural Language Processing in Learning Analytics
 
 核对定位：C10 §3.2（监督嵌入分类流程）、§3.4（15%标签分层抽样）、§3.5–3.6（BERT类嵌入与随机森林）、§3.8（训练及留出评价、人机一致性、投票）、§3.9（人工／自动编码对序列和TNA的影响）。本轮未为生成式LLM零样本或少样本编码补齐独立原始方法依据，该分支仅保留候选，不能以本章为其完整验证依据。
 

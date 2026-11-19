@@ -16,4 +16,4 @@ description: 用高斯线性混合模型分析连续学习结果的纵向增长�
 
 交付层级说明、固定与随机结构、方差及效应区间、预测轨迹和诊断。广义结果、额外 AR 残差、连续时间和复杂纵向缺失需要另核。观察到的增长与其教育解释受时间定义、采样和研究设计约束。
 
-实施时查[方法卡](../../methods/cards/24-longitudinal-multilevel.md)和[原始材料阅读包](../../research/method-source-packs/24-longitudinal-multilevel.md)。
+实施时查[方法卡](../../methods/cards/24-longitudinal-multilevel.md)和[方法阅读笔记](../../research/method-source-packs/24-longitudinal-multilevel.md)。

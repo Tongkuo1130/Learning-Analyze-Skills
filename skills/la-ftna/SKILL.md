@@ -20,4 +20,4 @@ description: 以有序学习事件的转移次数构建 FTNA，比较转移工�
 
 使用归档示例核对原始转移频次时，见[运行验证与重跑程序](../../research/validation/README.md)。
 
-依据[方法卡](../../methods/cards/31-tna.md)和[原始材料阅读包](../../research/method-source-packs/31-tna.md)。核对频次与缩放时读归档的 [FTNA 教程源码](https://github.com/sonsoleslp/tna/blob/a7638bfa90ddf85e752199a3a01f1598d8f62311/vignettes/articles/ftna.Rmd)与[转移权重源码](https://github.com/sonsoleslp/tna/blob/a7638bfa90ddf85e752199a3a01f1598d8f62311/R/build.R)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。
+依据[方法卡](../../methods/cards/31-tna.md)和[方法阅读笔记](../../research/method-source-packs/31-tna.md)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。

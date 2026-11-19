@@ -60,9 +60,9 @@
 
 - R: lavaan、semTools
 
-- [B21] Learning analytics methods and tutorials - 21  Structural Equation Modeling with R for Education Scientists：[原始来源](https://lamethods.org/book1/chapters/ch21-sem/ch21-sem.html)
-- [B20] Learning analytics methods and tutorials - 20  Factor Analysis in Education Research Using R：[原始来源](https://lamethods.org/book1/chapters/ch20-factor-analysis/ch20-factor.html)
-- [CAUSAL] Hernán & Robins，Causal Inference: What If，2025-01-02 在线修订版：[原始来源](https://miguelhernan.org/whatifbook)
+- [B21] Learning analytics methods and tutorials - 21  Structural Equation Modeling with R for Education Scientists
+- [B20] Learning analytics methods and tutorials - 20  Factor Analysis in Education Research Using R
+- [CAUSAL] Hernán & Robins，Causal Inference: What If，2025-01-02 在线修订版
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。
 

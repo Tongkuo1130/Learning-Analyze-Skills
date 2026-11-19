@@ -14,4 +14,4 @@ description: 估计时间不变的序列亚群及各亚群内随时间变化的�
 
 每个隐状态应以该类发射分布描述，跨类状态只有在建立可比性后才使用同名标签。观测状态已直接给出且只需稳定亚群时用[混合 Markov](../la-mixture-markov/SKILL.md)。
 
-按需查[方法卡](../../methods/cards/09-markov.md)与[混合模型阅读包](../../research/method-source-packs/09-markov.md) B12 §2.4、§4.2.4，多通道查[多通道阅读包](../../research/method-source-packs/10-multichannel.md) B13 §13.2.4、§13.4.5。
+按需查[方法卡](../../methods/cards/09-markov.md)与[混合模型阅读笔记](../../research/method-source-packs/09-markov.md) B12 §2.4、§4.2.4，多通道查[多通道阅读笔记](../../research/method-source-packs/10-multichannel.md) B13 §13.2.4、§13.4.5。

@@ -60,10 +60,10 @@
 
 - 原作者R: mdrqa.R、MATLAB: MDRQA.m；crqa多维实现需核参数口径
 
-- [MD16] Wallot, Roepstorff & Mønster 2016，MdRQA 原始方法：[原始来源](https://doi.org/10.3389/fpsyg.2016.01835)
-- [MD18] Wallot & Leonardi 2018，CRQA、DCRP、MdRQA 教程：[原始来源](https://doi.org/10.3389/fpsyg.2018.02232)
-- [MD21] Coco et al. 2021，crqa 单维与多维方法：[原始来源](https://doi.org/10.32614/RJ-2021-062)
-- [MD-REPO] Wallot/MdRQA 原作者仓库快照；具体提交见 COMMIT.txt：[原始来源](https://github.com/Wallot/MdRQA)
+- [MD16] Wallot, Roepstorff & Mønster 2016，MdRQA 原始方法（DOI 10.3389/fpsyg.2016.01835）
+- [MD18] Wallot & Leonardi 2018，CRQA、DCRP、MdRQA 教程（DOI 10.3389/fpsyg.2018.02232）
+- [MD21] Coco et al. 2021，crqa 单维与多维方法（DOI 10.32614/RJ-2021-062）
+- [MD-REPO] Wallot/MdRQA 原作者仓库快照；具体提交见 COMMIT.txt
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。
 

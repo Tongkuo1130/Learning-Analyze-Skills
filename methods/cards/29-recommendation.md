@@ -65,7 +65,7 @@
 
 已核对的位置：H17第20章，PDF第235—240页，尤其第236页的“数据集—离线研究—用户研究—真实部署”四阶段评价；recommenderlab README“Recommender Evaluation”中的given-n、all-but-x与评分／Top-N指标。该章是推荐实验设计入口，不是证明学习效果的现成方案；时间留出、曝光偏差和学习增益评价仍需按实际系统补齐。
 
-- [REC] recommenderlab 作者仓库 README：[原始来源](https://github.com/mhahsler/recommenderlab)
-- [H17] Handbook of Learning Analytics 2017；推荐系统第20章、随机实验第18章：[原始来源](https://www.solaresearch.org/publications/hla-17/)
+- [REC] recommenderlab 作者仓库 README
+- [H17] Handbook of Learning Analytics 2017；推荐系统第20章、随机实验第18章
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。

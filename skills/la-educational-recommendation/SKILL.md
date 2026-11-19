@@ -16,4 +16,4 @@ description: 为学生排序可达的资源、活动或题目，依据目标和�
 
 交付推荐规则和清单、基线比较、离线协议、失败样例及适用范围。排序或点击表现回答离线目标。学习增益需要用[因果推断](../la-causal-inference/SKILL.md)审查额外的效果设计。
 
-实施时查[方法卡](../../methods/cards/29-recommendation.md)和[原始材料阅读包](../../research/method-source-packs/29-recommendation.md)。
+实施时查[方法卡](../../methods/cards/29-recommendation.md)和[方法阅读笔记](../../research/method-source-packs/29-recommendation.md)。

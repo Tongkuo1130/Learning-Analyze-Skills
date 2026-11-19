@@ -21,4 +21,4 @@ description: 用探索性因子分析（EFA）发现教育量表条目背后的�
 
 ## 来源与通用规范
 
-按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/20-factor-analysis.md)及[原始材料阅读包](../../research/method-source-packs/20-factor-analysis.md)中 B20 §4.1–4.3。
+按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/20-factor-analysis.md)及[方法阅读笔记](../../research/method-source-packs/20-factor-analysis.md)中 B20 §4.1–4.3。

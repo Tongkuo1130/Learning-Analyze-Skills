@@ -6,8 +6,10 @@
 - k-means 依赖欧氏距离和中心代表，k-medoids 以样本对象作为代表，可使用适配的相异度。层次聚类还需记录链接方法和切树规则。
 - 比较候选簇数的簇规模、轮廓系数和重抽样稳定性。若轮廓评价使用了另一种距离，两个距离都记录。用外部指标描述簇时说明探索性质。
 
-## 原文定位
+## 分析示例
 
-- §3.1–3.3 距离与算法，§4.2.4 跨方法比较。[Learning analytics methods and tutorials - 8  Dissimilarity-based Cluster Analysis of Educational Data: A Comparative Tutorial using R](https://lamethods.org/book1/chapters/ch08-clustering/ch8-clus.html)
+每位学生用练习次数、讨论次数和平均学习时长表示。先查量纲，再比较缩放前后的聚类。对每个候选簇列人数、代表样本与指标分布，核对小簇是否由少数异常值撑出。
 
-[对应方法卡](../../methods/cards/05-clustering.md) · [运行验证](../validation/open-data.md)
+## 书目和章节
+
+- §3.1–3.3 距离与算法，§4.2.4 跨方法比较。Learning analytics methods and tutorials - 8  Dissimilarity-based Cluster Analysis of Educational Data: A Comparative Tutorial using R

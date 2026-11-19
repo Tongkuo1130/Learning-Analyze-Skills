@@ -21,4 +21,4 @@ description: 在学习互动网络中识别连接紧密的节点社区，适用�
 
 ## 来源与通用规范
 
-按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/14-community.md)及[原始材料阅读包](../../research/method-source-packs/14-community.md)中 B16 §3–4 与归档的 Louvain、Leiden 接口核对。
+按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/14-community.md)及[方法阅读笔记](../../research/method-source-packs/14-community.md)中 B16 §3–4 与归档的 Louvain、Leiden 接口核对。

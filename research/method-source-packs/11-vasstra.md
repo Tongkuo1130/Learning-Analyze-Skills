@@ -6,13 +6,15 @@
 - 依真实课程或阶段顺序把状态排成序列，再按轨迹相似程度归纳不同类型。保留从原始指标到状态、再到轨迹类型的对应表。
 - 检验阶段内缩放、分群模型、状态数和序列距离会怎样影响最终轨迹。若某阶段指标定义变化，先确认状态是否还能跨阶段解释。
 
-## 原文定位
+## 分析示例
 
-- §2–3 三阶段框架，§4.3–4.5 教程案例。[Learning analytics methods and tutorials - 11  Modeling the Dynamics of Longitudinal Processes in Education. A tutorial with R for The VaSSTra Method](https://lamethods.org/book1/chapters/ch11-vasstra/ch11-vasstra.html)
-- §3.1 序列表示与比较。[Learning analytics methods and tutorials - 10  Sequence Analysis in Education: Principles, Technique, and Tutorial with R](https://lamethods.org/book1/chapters/ch10-sequence-analysis/ch10-seq.html)
+先用每周访问、讨论和提交指标归类出周状态，再把各周状态按学生拼成序列。保留学生与周对应的状态和归属概率，最后用轨迹相异度聚类，并检查替换周状态模型后结果是否稳定。
+
+## 书目和章节
+
+- §2–3 三阶段框架，§4.3–4.5 教程案例。Learning analytics methods and tutorials - 11  Modeling the Dynamics of Longitudinal Processes in Education. A tutorial with R for The VaSSTra Method
+- §3.1 序列表示与比较。Learning analytics methods and tutorials - 10  Sequence Analysis in Education: Principles, Technique, and Tutorial with R
 
 ### 延伸阅读
 
-- [Learning analytics methods and tutorials - 9  An Introduction and R Tutorial to Model-based Clustering in Education via Latent Profile Analysis](https://lamethods.org/book1/chapters/ch09-model-based-clustering/ch9-model.html)
-
-[对应方法卡](../../methods/cards/11-vasstra.md) · [运行验证](../validation/open-data.md)
+- Learning analytics methods and tutorials - 9  An Introduction and R Tutorial to Model-based Clustering in Education via Latent Profile Analysis

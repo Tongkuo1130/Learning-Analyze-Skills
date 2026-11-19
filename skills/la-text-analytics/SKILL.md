@@ -21,4 +21,4 @@ description: 探索课程评价、论坛、学习日志文本或访谈中的词�
 
 ## 来源与通用规范
 
-按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/18-text-analytics.md)及[原始材料阅读包](../../research/method-source-packs/18-text-analytics.md)中 C09 §3.1–3.5，尤其核对教程对文档 ID 的处理。
+按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/18-text-analytics.md)及[方法阅读笔记](../../research/method-source-packs/18-text-analytics.md)中 C09 §3.1–3.5，尤其核对教程对文档 ID 的处理。

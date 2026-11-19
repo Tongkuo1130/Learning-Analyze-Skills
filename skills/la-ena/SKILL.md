@@ -21,4 +21,4 @@ description: 用认知网络分析（ENA）建模学习话语或活动中理论�
 
 ## 来源与通用规范
 
-按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/16-ena.md)及[原始材料阅读包](../../research/method-source-packs/16-ena.md)中 B18 §3.3–3.7、§5.1。
+按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/16-ena.md)及[方法阅读笔记](../../research/method-source-packs/16-ena.md)中 B18 §3.3–3.7、§5.1。

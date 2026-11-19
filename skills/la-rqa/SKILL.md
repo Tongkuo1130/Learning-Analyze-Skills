@@ -21,4 +21,4 @@ description: 用递归量化分析 RQA 描述单个学习过程在同一条有�
 
 使用 `crqa` 2.1.0 且排除主对角线时，如果 RR 的分母仅含纳入比较的格子，显式设置 `rr_denom="valid"`，并与所设 Theiler 窗同时核对。
 
-依据[方法卡](../../methods/cards/32-rqa.md)和[原始材料阅读包](../../research/method-source-packs/32-rqa.md)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。
+依据[方法卡](../../methods/cards/32-rqa.md)和[方法阅读笔记](../../research/method-source-packs/32-rqa.md)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。

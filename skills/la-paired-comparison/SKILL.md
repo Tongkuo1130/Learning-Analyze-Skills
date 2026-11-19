@@ -15,4 +15,4 @@ description: 估计同一学习者前后、交叉条件下或明确匹配对象�
 
 报告条件定义、完整对分母、个体变化图、差异及区间。推断针对配对差值及对与对之间的独立性。只有单组前后资料时，解释限于观察到的变化，无法据此分离干预、时间趋势和其他同期事件。
 
-实施时查[方法卡](../../methods/cards/02-group-comparison.md)和[原始材料阅读包](../../research/method-source-packs/02-group-comparison.md)。
+实施时查[方法卡](../../methods/cards/02-group-comparison.md)和[方法阅读笔记](../../research/method-source-packs/02-group-comparison.md)。

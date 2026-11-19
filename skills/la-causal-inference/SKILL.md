@@ -16,4 +16,4 @@ description: 评估教育干预的因果识别条件，定义估计目标，并�
 
 交付估计目标、设计图或因果图、识别假设、估计与区间及诊断。拟合、组差显著和预测准确只能支持各自的统计结论，因果结论依赖设计和假设。
 
-实施时查[方法卡](../../methods/cards/25-causal.md)和[原始材料阅读包](../../research/method-source-packs/25-causal.md)。
+实施时查[方法卡](../../methods/cards/25-causal.md)和[方法阅读笔记](../../research/method-source-packs/25-causal.md)。

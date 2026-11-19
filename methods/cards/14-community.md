@@ -60,11 +60,11 @@
 
 - R: igraph；算法能力随图类型核对
 
-- 2026-11-07补充本地快照：[Louvain](https://r.igraph.org/reference/cluster_louvain.html)、[Leiden](https://r.igraph.org/reference/cluster_leiden.html)。原始HTML及下载校验值位于同一目录。
+- 2026-11-07补充本地快照：Louvain、Leiden。原始HTML及下载校验值位于同一目录。
 
-- [B16] Learning analytics methods and tutorials - 16  Community Detection in Learning Networks Using R：[原始来源](https://lamethods.org/book1/chapters/ch16-community/ch16-comm.html)
-- [B15] Learning analytics methods and tutorials - 15  Social Network Analysis: A primer, a guide and a tutorial in R：[原始来源](https://lamethods.org/book1/chapters/ch15-sna/ch15-sna.html)
+- [B16] Learning analytics methods and tutorials - 16  Community Detection in Learning Networks Using R
+- [B15] Learning analytics methods and tutorials - 15  Social Network Analysis: A primer, a guide and a tutorial in R
 
-核对定位：B16 §1（密集社区与blockmodeling区别、模块度）、§3（算法目标）、§4（有向Infomap、权重、简化和孤立节点）。现行接口核对 [Louvain 的 graph／weights／resolution](https://r.igraph.org/reference/cluster_louvain.html)及 [Leiden 的 graph／objective_function](https://r.igraph.org/reference/cluster_leiden.html)，查阅日期 2026-11-06。教程中的模块度经验值不作为显著性阈值；重叠社区、负权图、二模网络与块模型尚未形成独立执行分支。
+核对定位：B16 §1（密集社区与blockmodeling区别、模块度）、§3（算法目标）、§4（有向Infomap、权重、简化和孤立节点）。现行接口核对 Louvain 的 graph／weights／resolution及 Leiden 的 graph／objective_function，查阅日期 2026-11-06。教程中的模块度经验值不作为显著性阈值；重叠社区、负权图、二模网络与块模型尚未形成独立执行分支。
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。

@@ -64,8 +64,8 @@
 
 已核对的位置：B05 §4“Correlation”、§5“Linear regression”（模型假设及残差诊断）、§6“Logistic regression”（二元响应、logit与glm示例）；B07 §3.7数值成绩预测。初稿低估了B05对Logistic回归的覆盖，现已更正。计数、稳健标准误及复杂链接函数仍需专门来源和实现核对。
 
-- [B05] Learning analytics methods and tutorials - 5  Introductory Statistics with R for Educational Researchers：[原始来源](https://lamethods.org/book1/chapters/ch05-basic-stats/ch5-stats.html)
-- [B07] Learning analytics methods and tutorials - 7  Predictive Modelling in Learning Analytics: A Machine Learning Approach in R：[原始来源](https://lamethods.org/book1/chapters/ch07-prediction/ch7-pred.html)
-- [CAUSAL] Hernán & Robins，Causal Inference: What If，2025-01-02 在线修订版：[原始来源](https://miguelhernan.org/whatifbook)
+- [B05] Learning analytics methods and tutorials - 5  Introductory Statistics with R for Educational Researchers
+- [B07] Learning analytics methods and tutorials - 7  Predictive Modelling in Learning Analytics: A Machine Learning Approach in R
+- [CAUSAL] Hernán & Robins，Causal Inference: What If，2025-01-02 在线修订版
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。

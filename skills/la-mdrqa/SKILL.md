@@ -20,4 +20,4 @@ description: 用 MdRQA 度量同一个学习或协作系统的同步多维联合
 
 联合状态、嵌入与半径敏感性的实际核验见[运行验证](../../research/validation/README.md)。
 
-依据[方法卡](../../methods/cards/33-mdrqa.md)和[原始材料阅读包](../../research/method-source-packs/33-mdrqa.md)。核对旧实现时直接读[作者归档 R 源码](https://github.com/Wallot/MdRQA/blob/eedca902067e2180c527af480399a716145944a5/mdrqa.R)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。
+依据[方法卡](../../methods/cards/33-mdrqa.md)和[方法阅读笔记](../../research/method-source-packs/33-mdrqa.md)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。

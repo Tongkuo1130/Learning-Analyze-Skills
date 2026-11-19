@@ -71,7 +71,7 @@
 
 - R: TraMineR、WeightedCluster
 
-- [B10] Learning analytics methods and tutorials - 10  Sequence Analysis in Education: Principles, Technique, and Tutorial with R：[原始来源](https://lamethods.org/book1/chapters/ch10-sequence-analysis/ch10-seq.html)
+- [B10] Learning analytics methods and tutorials - 10  Sequence Analysis in Education: Principles, Technique, and Tutorial with R
 
 核对定位：B10 §3.1.1—3.1.3（字母表、时间方案、actor）、§3.1.6—3.1.8（相异度、聚类与后续比较）、§4.3（会话与顺序构造）、§4.6（相异度及聚类）。本卡的独立对象重抽样要求是本项目对重复观测的设计约束，教程没有提供通用推断执行器。
 

@@ -63,8 +63,8 @@
 
 - 实现按设计选择；暂不设全自动默认估计器
 
-- [CAUSAL] Hernán & Robins，Causal Inference: What If，2025-01-02 在线修订版：[原始来源](https://miguelhernan.org/whatifbook)
-- [H17] Handbook of Learning Analytics 2017；推荐系统第20章、随机实验第18章：[原始来源](https://www.solaresearch.org/publications/hla-17/)
+- [CAUSAL] Hernán & Robins，Causal Inference: What If，2025-01-02 在线修订版
+- [H17] Handbook of Learning Analytics 2017；推荐系统第20章、随机实验第18章
 
 方法定义与实现线索取自以上材料；追问顺序、数据契约、推荐流程和交付结构是本项目的设计综合，并非原书逐字规范。软件名称只表示候选实现，不代表已安装或运行通过。
 

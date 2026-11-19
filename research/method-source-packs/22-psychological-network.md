@@ -6,9 +6,11 @@
 - EGA 估计条目网络并按社区结构提出维度。重复抽样检查维度与条目归属，审查高度相似条目并保留内容覆盖。
 - 分别报告边权不确定性和中心性稳定性。横断面网络主要支持个体间关联，动态或因果解释依赖时间结构或研究设计。
 
-## 原文定位
+## 分析示例
 
-- §3 网络估计、稳定性与比较。[Learning analytics methods and tutorials - 19  Psychological Networks: A Modern Approach to Analysis of Learning and Complex Learning Processes](https://lamethods.org/book1/chapters/ch19-psychological-networks/ch19-psych.html)
-- §3.1–3.3 EGA、冗余检查和动态扩展。[Advanced learning analytics methods - 13  The Advanced Applications of Psychological Networks with Exploratory Graph Analysis](https://lamethods.org/book2/chapters/ch13-ega/ch13-ega.html)
+在学习动机量表中，条目网络可用于识别在其余条目条件下的连接。若研究问题是量表维度，则进一步对网络做社区划分，报告稳定归属和摇摆条目，并用题目语义核对维度解释。
 
-[对应方法卡](../../methods/cards/22-psychological-network.md) · [运行验证](../validation/open-data.md)
+## 书目和章节
+
+- §3 网络估计、稳定性与比较。Learning analytics methods and tutorials - 19  Psychological Networks: A Modern Approach to Analysis of Learning and Complex Learning Processes
+- §3.1–3.3 EGA、冗余检查和动态扩展。Advanced learning analytics methods - 13  The Advanced Applications of Psychological Networks with Exploratory Graph Analysis

@@ -14,4 +14,4 @@ description: 从跨阶段多变量测量构造可比状态，再形成学习者�
 
 交付变量到状态映射、状态剖面和轨迹图、两阶段评价和不确定性。VaSSTra 用于描述典型路径。直接估计状态转移看[观测 Markov](../la-observed-markov/SKILL.md)或[隐 Markov](../la-hidden-markov/SKILL.md)，连续增长见[纵向增长方法卡](../../methods/cards/24-longitudinal-multilevel.md)。
 
-按需查[方法卡](../../methods/cards/11-vasstra.md)及[原始阅读包](../../research/method-source-packs/11-vasstra.md) B11 §2、§4.3–4.5。
+按需查[方法卡](../../methods/cards/11-vasstra.md)及[方法阅读笔记](../../research/method-source-packs/11-vasstra.md) B11 §2、§4.3–4.5。

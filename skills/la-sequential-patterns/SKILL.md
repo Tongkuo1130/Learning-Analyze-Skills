@@ -14,4 +14,4 @@ description: 从有序学习事件中发现反复出现的活动子序列，计�
 
 交付模式及支持度表、序列与学生覆盖数、约束、过滤和验证结果。高频片段可用于定位值得追查的行为，策略效果需另有设计支持。比较整条路径转入[整体序列分析](../la-sequence-analysis/SKILL.md)。
 
-按需查[方法卡](../../methods/cards/08-sequential-patterns.md)及[原始阅读包](../../research/method-source-packs/08-sequential-patterns.md)中 cSPADE 的 Details、Warning 和 Examples。
+按需查[方法卡](../../methods/cards/08-sequential-patterns.md)及[方法阅读笔记](../../research/method-source-packs/08-sequential-patterns.md)中的输入排序与间隔示例。

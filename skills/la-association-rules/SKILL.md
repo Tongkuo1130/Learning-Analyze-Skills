@@ -16,4 +16,4 @@ description: 从学习资源、活动或行为的事务级共现中挖掘频繁�
 
 交付事务口径、项集或规则表、计数、过滤和稳定性。箭头表示条件共现的方向。时间先后与因果需要各自的数据和设计。
 
-实施时查[方法卡](../../methods/cards/28-association.md)和[原始材料阅读包](../../research/method-source-packs/28-association.md)。
+实施时查[方法卡](../../methods/cards/28-association.md)和[方法阅读笔记](../../research/method-source-packs/28-association.md)。

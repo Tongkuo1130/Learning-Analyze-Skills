@@ -16,4 +16,4 @@ description: 用教育特征或已有相异度矩阵探索学习者、会话或�
 
 簇是给定表示与算法下的划分。报告相似性证据与不确定性，避免把簇名当作学生的固定属性。需要概率归属时看[潜在剖面分析](../la-lpa/SKILL.md)。
 
-实施时查[方法卡](../../methods/cards/05-clustering.md)和[原始材料阅读包](../../research/method-source-packs/05-clustering.md)。
+实施时查[方法卡](../../methods/cards/05-clustering.md)和[方法阅读笔记](../../research/method-source-packs/05-clustering.md)。

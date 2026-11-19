@@ -15,4 +15,4 @@ description: 估计通过、退课等二元学习结果与解释变量的条件�
 
 交付模型式、样本与事件数、系数和条件概率、收敛与敏感性结果。优势比和风险比对应不同尺度。因果解释依赖分配设计和调整依据。
 
-实施时查[方法卡](../../methods/cards/03-regression.md)和[原始材料阅读包](../../research/method-source-packs/03-regression.md)。
+实施时查[方法卡](../../methods/cards/03-regression.md)和[方法阅读笔记](../../research/method-source-packs/03-regression.md)。

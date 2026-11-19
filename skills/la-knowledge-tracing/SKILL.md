@@ -22,4 +22,4 @@ description: 用知识追踪（KT）规划和评估同一学习者按知识点�
 
 ## 来源与通用规范
 
-按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/23-knowledge-tracing.md)及[原始材料阅读包](../../research/method-source-packs/23-knowledge-tracing.md)中 KT 综述 PDF 第 5–9、20–24 页。
+按[共同分析规范](../../methods/共同分析规范.md)记录数据口径、参数与运行证据。参照[方法卡](../../methods/cards/23-knowledge-tracing.md)及[方法阅读笔记](../../research/method-source-packs/23-knowledge-tracing.md)中 KT 综述 PDF 第 5–9、20–24 页。

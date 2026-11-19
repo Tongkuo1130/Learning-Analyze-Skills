@@ -17,4 +17,4 @@ description: 使用个体内 VAR 或 graphicalVAR 分析学习者密集重复测
 
 ## 参考与记录
 
-依据[方法卡](../../methods/cards/34-idiographic.md)和[原始材料阅读包](../../research/method-source-packs/34-idiographic.md)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。
+依据[方法卡](../../methods/cards/34-idiographic.md)和[方法阅读笔记](../../research/method-source-packs/34-idiographic.md)。按[共同分析规范](../../methods/共同分析规范.md)保存输入、参数、软件版本及实际运行记录。

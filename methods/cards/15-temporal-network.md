@@ -63,7 +63,7 @@
 
 - 教程R: networkDynamic、tsna、ndtv；运行前核版本
 
-- [B17] Learning analytics methods and tutorials - 17  Temporal network analysis: Introduction, methods and analysis with R：[原始来源](https://lamethods.org/book1/chapters/ch17-temporal-networks/ch17-tna.html)
+- [B17] Learning analytics methods and tutorials - 17  Temporal network analysis: Introduction, methods and analysis with R
 
 核对定位：B17 §2.1（事件／区间边）、§2.2（time-respecting paths与reachability）、§4（`edge.spells`、以讨论起止构造区间、活跃子图）、§4.2.1–4.2.2（`tSnaStats`、`aggregate.dur`及逐时指标）。上述区间构造的代码按讨论分组取min/max，与叙述中的“发帖至最后回复”并不完全等价，实际实现前须明确选择并用原始日志核对。教程没有提供适用于所有学习网络的结束时间估计规则。
 

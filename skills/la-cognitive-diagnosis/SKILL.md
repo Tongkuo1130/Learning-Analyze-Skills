@@ -16,4 +16,4 @@ description: 用题目作答和专家定义的 Q 矩阵估计二元知识属性�
 
 交付 Q 矩阵与修订依据、模式定义、拟合与分类质量、个体诊断及局限。静态作答支持当前属性估计，学习顺序和获得过程需时间信息与相应模型。首个可对照的复现候选为 Ma 与 de la Torre 2020 §5 的概率题数据。
 
-实施时查[方法卡](../../methods/cards/27-cognitive-diagnosis.md)和[原始材料阅读包](../../research/method-source-packs/27-cognitive-diagnosis.md)。
+实施时查[方法卡](../../methods/cards/27-cognitive-diagnosis.md)和[方法阅读笔记](../../research/method-source-packs/27-cognitive-diagnosis.md)。
